@@ -1,0 +1,3 @@
+Players Level 20 and above can initiate the [Chocobo's Wounds](https://ffxiclopedia.fandom.com/wiki/Chocobo%27s_Wounds) Quest to earn their Chocobo License. *You only need to wait 1 earth minute between feedings to complete the quest*. You will need a total of 4 [Gausebit Grass](https://ffxiclopedia.fandom.com/wiki/Gausebit_Grass)
+
+![Gausebit Grass](https://static.wikia.nocookie.net/ffxi/images/0/03/GausebitGrass.gif/revision/latest/scale-to-width-down/367?cb=20060828182629)

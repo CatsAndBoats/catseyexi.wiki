@@ -1,0 +1,1 @@
+Please refer to the [New Player Guide by Toxic](https://docs.google.com/document/d/1A-LDqBM-hP6Sl2GsiqG9J1xx7fic4Xf9hb_Ar0PWqy0/edit)

@@ -1,0 +1,1 @@
+Come join the fun! Ashita/Windower: `--server server.catseyexi.com`  Web: `www.catseyexi.com`  Discord: `https://discord.gg/v57wvd6Cx5`

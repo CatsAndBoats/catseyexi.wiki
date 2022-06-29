@@ -1,0 +1,3 @@
+The base armor pieces used to conjure salvage armor are dropped by various wyrms, land kings, and beastman gods throughout the server as outlined in the **[Lootz Patch Notes](https://docs.google.com/spreadsheets/d/1iSwJNLb5hzdwImH0vM6eSY3gEiC2nSK4uuPFcbceKSw/edit#gid=0)** and then traded to Ghanraam in Aht Urhgan Whitegate (K-10) for level 75 equipment. The categories of each type of equipment as well as the equipment available for trade listed below:
+
+[Salvage Gear](http://catseyexi.com/docs/CatsEyeXI_Salvage_Gear.pdf)

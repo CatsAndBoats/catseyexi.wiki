@@ -1,0 +1,1 @@
+When ranking up you need to wait for next guild points day.

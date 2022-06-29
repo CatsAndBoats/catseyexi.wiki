@@ -1,7 +1,51 @@
-Our repository is a fork of LandSandBoat.
 
-We have 3 main branches:
+### Welcome Center
+* [What Works?](https://github.com/beneliezer/catseyexi-wiki/wiki/What-Works%3F)
+* [Server Information](https://github.com/beneliezer/catseyexi-wiki/wiki/Server-Information)
+* [Server Rules](https://github.com/beneliezer/catseyexi-wiki/wiki/Server-Rules)
+* [Client Installation & Setup](https://github.com/beneliezer/catseyexi-wiki/wiki/Client-Installation-&-Updates-(Credit:-Teo,-Demiurge))
+* [Ashita & Windower Setup](https://github.com/beneliezer/catseyexi-wiki/wiki/Ashita-&-Windower-Setup-(Configuring-your-client)-(Credit:-Teo,-Demiurge))
+* [Frequently Asked Questions](https://github.com/beneliezer/catseyexi-wiki/wiki/Frequently-Asked-Questions)
+* [Known Bugs](https://github.com/beneliezer/catseyexi-wiki/wiki/Known-Bugs)
+* [Patch Notes](https://github.com/beneliezer/catseyexi-wiki/wiki/Patch-Notes)
+* [New Player Guide by Toxic](https://docs.google.com/document/d/1A-LDqBM-hP6Sl2GsiqG9J1xx7fic4Xf9hb_Ar0PWqy0/edit)
+* [Crafting Guides by Graves](https://docs.google.com/spreadsheets/d/1giganDeEp04gQQofkQI1MasswaloKgjZXcf2o0m1rD0/edit?usp=sharing)
 
-1. base (bare bones LSB that we use to generate PR's with).
-2. mods (latest and greatest features from LSB as well as our modificiations)
-3. stable (known to be a rock solid release with limited crashing, plus our modifications)
+***
+
+### Custom Content
+* [Destrier Beret / Chocobo Shirt](https://github.com/beneliezer/catseyexi-wiki/wiki/Destrier-Beret---Chocobo-Shirt)
+* [Trust Magic](https://github.com/beneliezer/catseyexi-wiki/wiki/Trust-Magic)
+* [Extra Trust slots](https://github.com/beneliezer/catseyexi-wiki/wiki/Extra-Trust-slots)
+* [Auction House Bot and How it Works](https://github.com/beneliezer/catseyexi-wiki/wiki/Auction-House-Bot-(being-phased-out))
+* [Custom Loot Drops](https://github.com/beneliezer/catseyexi-wiki/wiki/Custom-Loot-Drops)
+* [Crafting Rewards (Additional Trust Slots and Free Relic Weapon)](https://github.com/beneliezer/catseyexi-wiki/wiki/Crafting-Rewards-(Additional-Trust-Slots-&-Free-Relic-Weapon))
+* [Unlocking a Myth | Mythic Weapon Quest](https://github.com/beneliezer/catseyexi-wiki/wiki/Unlocking-a-Myth-(Custom-Mythic-Quest))
+* [Unlocking Mythic weaponskills](https://github.com/beneliezer/catseyexi-wiki/wiki/Mythic-Weaponskills)
+* [Synergy items](https://github.com/beneliezer/catseyexi-wiki/wiki/Synergy-Items)
+* [Exchanging Relic Weapons](https://github.com/beneliezer/catseyexi-wiki/wiki/Exchanging-Relic-Weapons)
+* [Ancient Beastcoin Item Exchange](https://github.com/beneliezer/catseyexi-wiki/wiki/Ancient-Beastcoin-Exchange-Items)
+* [Salvage gear](https://github.com/beneliezer/catseyexi-wiki/wiki/Salvage-Gear)
+* [Assault gear](https://github.com/beneliezer/catseyexi-wiki/wiki/Assault-Gear)
+* [Augmenting Gear](https://github.com/beneliezer/catseyexi-wiki/wiki/Augmenting-Gear)
+* [Curio Vendor Moogles](https://github.com/beneliezer/catseyexi-wiki/wiki/Curio-Vendor-Moogle)
+* [Kupo Shield](https://github.com/beneliezer/catseyexi-wiki/wiki/Kupo-Shield)
+* [Custom commands](https://github.com/beneliezer/catseyexi-wiki/wiki/Custom-Commands)
+* [Login Campaigns](https://github.com/beneliezer/catseyexi-wiki/wiki/Login-Campaigns)
+* [Earning Mercenary Badges](https://github.com/beneliezer/catseyexi-wiki/wiki/Improvised-Mercenary-Ranking)
+* [Weekly HNM Hunt System](https://github.com/beneliezer/catseyexi-wiki/wiki/Weekly-HNM-Hunt-System)
+* [Breaking Through | Aeonic Weaponskill Unlock](https://github.com/beneliezer/catseyexi-wiki/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock)
+* [Crystal Crunch (Crystal Exchanger)](https://github.com/beneliezer/catseyexi-wiki/wiki/Crystal-Crunch-(Crystal-Exchanger))
+* [Teodor's Chair Shop](https://github.com/beneliezer/catseyexi-wiki/wiki/Teodor's-Chair-Shop)
+* [Puppetmaster Attachments and Artifact Armor](https://github.com/beneliezer/catseyexi-wiki/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
+* [Domain Invasion](https://github.com/beneliezer/catseyexi-wiki/wiki/Domain-Invasion)
+
+***
+### Frequently Asked Questions
+* [Do NM Timers Reset on Server Restart?](https://i.giphy.com/media/gOkawaguYNiSI/200.gif)
+* [How Do I Earn Gil?](https://github.com/beneliezer/catseyexi-wiki/wiki/How-do-I-earn-gil%3F)
+* [Can I Make Relic Weapons](https://i.giphy.com/media/gOkawaguYNiSI/200.gif)
+* [Can I Make Mythic Weapons](https://i.giphy.com/media/gOkawaguYNiSI/200.gif)
+* [How Long Do I Need to Wait Between Chocobo Feedings?](https://github.com/beneliezer/catseyexi-wiki/wiki/How-long-do-I-have-to-wait-between-Chocobo-Feeding%3F-(Chocobo-License-Quest))
+* [What are Mounts and How do I get one?](https://github.com/beneliezer/catseyexi-wiki/wiki/What-are-Mounts-and-How-do-I-get-one%3F)
+* [My Guild Point Items are Not Being Accepted](https://github.com/beneliezer/catseyexi-wiki/wiki/Crafting-Guild-NPC-won't-Accept-my-Guild-Point-Items)
