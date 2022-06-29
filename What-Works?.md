@@ -65,4 +65,4 @@ For the most part, everything works or is in the process of being implemented. P
 
 **Trusts**
 
-Please see the Wiki page for [Trust Magic](https://github.com/catseyexi/wiki/wiki/Trust-Magic).
+Please see the Wiki page for [Trust Magic](https://github.com/CatsEyeXI/catseyexi/wiki/Trust-Magic).

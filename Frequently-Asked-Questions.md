@@ -3,12 +3,12 @@ A: [https://ffxiclopedia.fandom.com/wiki/Trust_permit](https://ffxiclopedia.fand
 
 **Note: You must be at least level 5 to begin this quest.**
 
-**Note: We also have a quest that allows you to unlock a 4th and 5th trust, see details [here](https://github.com/catseyexi/wiki/wiki/Relic-Weapons).**
+**Note: We also have a quest that allows you to unlock a 4th and 5th trust, see details [here](https://github.com/CatsEyeXI/catseyexi/wiki/Relic-Weapons).**
 
 ***
 
 ### Q. Why are the first few characters getting cut off in my chat log?
-A: You need to update your client, see the section for Updating Client [here](https://github.com/catseyexi/wiki/wiki/Client-Installation-&-Updates-(Credit:-Teo,-Demiurge)).
+A: You need to update your client, see the section for Updating Client [here](https://github.com/CatsEyeXI/catseyexi/wiki/Client-Installation-&-Updates-(Credit:-Teo,-Demiurge)).
 
 ***
 

@@ -15,7 +15,7 @@
     * There will be additional rewards at a later date.
 * [Corua](https://ffxiclopedia.fandom.com/wiki/Corua) in Southern San d'Oria now also sells fishing supplies.
   * This is temporary.
-* [Added custom NPC to trade special items for Ancient Beastcoins.](https://github.com/catseyexi/wiki/wiki/Ancient-Beastcoin-Exchange-Items)
+* [Added custom NPC to trade special items for Ancient Beastcoins.](https://github.com/CatsEyeXI/catseyexi/wiki/Ancient-Beastcoin-Exchange-Items)
 * [Limbus](https://ffxiclopedia.fandom.com/wiki/Category:Limbus) monsters won't link anymore.
   * This will immensely help to lowman or even solo this content.
   * No Trust Magic usable as of now.
@@ -50,15 +50,15 @@
 
 ### CatsEye-specific changes:
 * Login Campaign items have been rotated recently. Until end of January.
-* Big changes and updates to our [Wiki](https://github.com/catseyexi/wiki/wiki) page, be sure to check it out!
-* [Aht Urhgan mercenary ranks are now tied to ToAU mission progress!](https://github.com/catseyexi/wiki/wiki/Improvised-Mercenary-Ranking) Speak with the Curio Vendor Moogle to obtain your badges!
+* Big changes and updates to our [Wiki](https://github.com/CatsEyeXI/catseyexi/wiki) page, be sure to check it out!
+* [Aht Urhgan mercenary ranks are now tied to ToAU mission progress!](https://github.com/CatsEyeXI/catseyexi/wiki/Improvised-Mercenary-Ranking) Speak with the Curio Vendor Moogle to obtain your badges!
   * This makes purchasing items from the guards in Whitegate for Imperial Standings possible now!
 * Overhauled Free Crafting Relic NPC Momiji.
   * If you got your free relic from Momiji and want another crafts relic then you can now trade her **ANY** relic in exchange for it!
   * _Example 1:_ You have Mandau from Leathercraft100 and want Aegis instead. You level up Bonecraft to 100, trade her the Mandau and obtain your Aegis.
   * _Example 2:_ You have Mandau from Leathercraft100 and have Kikoku from somewhere else. You level up Bonecraft to 100, give her the Kikoku and obtain Aegis. Now you have Mandau and Aegis.
   * _Example 3:_ You have Mandau from Leathercraft100 and traded it with 10 million gil away for a Guttler. Now you want your Mandau back, tho. You trade your Guttler to Momiji and obtain Mandau again.
-  * Essentially, you can choose to craft to 100 again or [just pay 10 million Gil](https://github.com/catseyexi/wiki/wiki/Exchanging-Relic-Weapons).
+  * Essentially, you can choose to craft to 100 again or [just pay 10 million Gil](https://github.com/CatsEyeXI/catseyexi/wiki/Exchanging-Relic-Weapons).
   * This ensures a fully automatic process with no GM assistance and no dropping relics anymore.
 * Changes to the AH bot:
   * Field Boots added.
@@ -105,8 +105,8 @@ There might also be some gifts coming your way in your delivery boxes soon. Happ
 Hey everyone!
 
 ### CatsEye-specific changes:
-* [Relic Weapon exchange service is here!](https://github.com/catseyexi/wiki/wiki/Exchanging-Relic-Weapons)
-* [Added more Synergy items to Rakuru-Rakoru.](https://github.com/catseyexi/wiki/wiki/Synergy-Items)
+* [Relic Weapon exchange service is here!](https://github.com/CatsEyeXI/catseyexi/wiki/Exchanging-Relic-Weapons)
+* [Added more Synergy items to Rakuru-Rakoru.](https://github.com/CatsEyeXI/catseyexi/wiki/Synergy-Items)
   * [Iridal Staff](https://ffxiclopedia.fandom.com/wiki/Iridal_Staff)
   * [Fotia Gorget](https://ffxiclopedia.fandom.com/wiki/Fotia_Gorget)
 * Changed duration of player auction house listings from 3 to 7 days.

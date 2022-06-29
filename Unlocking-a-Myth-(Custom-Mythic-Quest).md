@@ -16,7 +16,7 @@ He will ask you for 5 imperial gold pieces which, upon trading, will deduct the 
 Since assaults are not fully implemented, your Assault rank on CatsEyeXI will be directly connected to your ToAU mission progress.
 These key item rewards will be moved around as support for more ToAU Missions are added.
 
-[Improvised Mercenary Ranking](https://github.com/catseyexi/wiki/wiki/Improvised-Mercenary-Ranking)
+[Improvised Mercenary Ranking](https://github.com/CatsEyeXI/catseyexi/wiki/Improvised-Mercenary-Ranking)
 
 Please must speak to a Curio Vendor Moogle in their Nation in order to receive their Key item(s) once the missions are complete.
 If you have multiple Key item rewards waiting, you will need to speak to the Moogle several times to receive each Key Item.
