@@ -25,7 +25,7 @@
 * Home Points **refill HP/MP**
 * [Treasure Caskets](https://ffxiclopedia.fandom.com/wiki/Treasure_Casket): **enabled & always 8 tries**
 * [Gobbie Mystery Box](https://ffxiclopedia.fandom.com/wiki/Gobbie_Mystery_Box): **enabled & starts after 1 day**
-* Fishing: **disabled** (for now)
+* Fishing: **ENABLED**
 
 **Transportation**
 * [Outposts](https://ffxiclopedia.fandom.com/wiki/Outpost_Teleportation): **enabled & all unlocked**
