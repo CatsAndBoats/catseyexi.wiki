@@ -45,5 +45,6 @@ Trade the base weapon you obtained in the first step and this will complete your
 
 ### Exchanging your mythic weapon (read carefully)
 1. Trade your mythic weapon to the Seaprince's Tombstone in Caedarva Mire (E-10)
-2. Visit Nonoroon (Aht Urhgan Whitegate) on the job you want the new mythic weapon for have 6000 Zeni, trade 5 Imperial Gold pieces, and he will give you a new base weapon.
-3. You will need at least 10,000 alexandrite stored on Paparoon (Nashmau) (either previously farmed or otherwise). Once this condition has been met you will be instructed to return to the Seaprince's Tombstone with the new base weapon to collect your reward.
+2. Visit Nonoroon (Aht Urhgan Whitegate) on the job you want the new mythic weapon for. You must have at least 6000 Zeni, and be level 75.
+3. After speaking with Nonoroon, trade him 5 Imperial Gold pieces, and he will give you a new base weapon.
+3. You will be told to go to Paparoon (Nashmau) to withdraw 10,000 alexandrite. Once this condition has been met you will be instructed to return to the Seaprince's Tombstone with the new base weapon to collect your reward.
