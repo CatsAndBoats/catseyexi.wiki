@@ -2,7 +2,7 @@
 To re-balance these jobs for the level 75 era, we have adjusted the stats on their artifact/relic armor, and have come up with special ways to obtain them.
  
 #### Rune Fencer Artifact Gear (Obtained via Custom Quest)
-<img src="https://user-images.githubusercontent.com/65316697/179601091-1240b34a-b617-4e18-ae56-e14e3531a06b.png" width="25%" height="25%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179601091-1240b34a-b617-4e18-ae56-e14e3531a06b.png" width="40%" height="40%"/>
 
 
 
