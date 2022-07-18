@@ -15,9 +15,9 @@ To re-balance these jobs for the level 75 era, we have adjusted the stats on the
 <img src="https://user-images.githubusercontent.com/65316697/179605679-fcffd24a-1c51-4438-bbc2-73f4429bad21.png" width="35%" height="35%"/>
 <img src="https://user-images.githubusercontent.com/65316697/179605691-55ee7e52-6f88-4423-86cd-0537c7db28a5.png" width="35%" height="35%"/>
 
-#### Geomancer Artifact Armor
-![image](https://user-images.githubusercontent.com/65316697/179606270-67e694d2-4644-4004-97ca-afd9f9684246.png)
-
-![image](https://user-images.githubusercontent.com/65316697/179606281-5988dd32-9b9f-4cbc-847a-c6affd4bcab5.png)
-![image](https://user-images.githubusercontent.com/65316697/179606290-3d7d2666-2257-43ac-a581-a56559a35f20.png)
-![image](https://user-images.githubusercontent.com/65316697/179606307-3f15e57d-3a3c-4896-929c-a6e307f5322f.png)
+#### Geomancer Artifact Armor (Obtained via Custom Quest)
+<img src="https://user-images.githubusercontent.com/65316697/179606270-67e694d2-4644-4004-97ca-afd9f9684246.png" width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179606609-11943c4e-7333-4d78-b5f4-082e1fd0f984.png" width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179606281-5988dd32-9b9f-4cbc-847a-c6affd4bcab5.png" width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179606290-3d7d2666-2257-43ac-a581-a56559a35f20.png" width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179606307-3f15e57d-3a3c-4896-929c-a6e307f5322f.png" width="35%" height="35%"/>
