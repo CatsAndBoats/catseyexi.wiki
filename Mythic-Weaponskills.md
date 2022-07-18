@@ -30,7 +30,7 @@ On CatsEyeXI, we have developed a custom path for players to unlock a mythic wea
 
 ### Description:
 `Ahaadah` will first ask you to deposit 200 merit points. Each time you have merit points stored trade him 1,000 gil and he will deduct them from you.
-He will next ask for 10 H. Kindred Crests. Trade them all at once, he won't take them otherwise.
+He will next ask for 10 H. Kindred Crests and 1 more merit point. Trade all crests at once along with 1 merit point, he won't take them otherwise.
 
 He will then send you to `Ru'Lude Gardens` to speak with `Falreze` in the Archduke's house. `Falreze` will ask you to obtain all 4 Dynamis city wins (Bastok, Windurst, San d'Oria, Jeuno), and their corresponding win key items.
 
