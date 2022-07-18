@@ -9,8 +9,8 @@ To re-balance these jobs for the level 75 era, we have adjusted the stats on the
 <img src="https://user-images.githubusercontent.com/65316697/179601174-5a579257-f8db-48ec-9a41-50a784afd36f.png" width="35%" height="35%"/>
 
 #### Rune Fencer Relic Armor (Obtained via Custom Quest)
-<img src="https://user-images.githubusercontent.com/65316697/179605649-8f24f5d4-aac3-454e-841a-4d044465430d.png width="35%" height="35%"/>
-<img src="https://user-images.githubusercontent.com/65316697/179605662-0a8d8cf0-8aed-4393-9bf2-af31014d4bb9.png width="35%" height="35%"/>
-<img src="https://user-images.githubusercontent.com/65316697/179605672-8b49b365-da43-4a9f-a544-e660752e5a39.png width="35%" height="35%"/>
-<img src="https://user-images.githubusercontent.com/65316697/179605679-fcffd24a-1c51-4438-bbc2-73f4429bad21.png width="35%" height="35%"/>
-<img src="https://user-images.githubusercontent.com/65316697/179605691-55ee7e52-6f88-4423-86cd-0537c7db28a5.png width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179605649-8f24f5d4-aac3-454e-841a-4d044465430d.png" width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179605662-0a8d8cf0-8aed-4393-9bf2-af31014d4bb9.png" width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179605672-8b49b365-da43-4a9f-a544-e660752e5a39.png" width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179605679-fcffd24a-1c51-4438-bbc2-73f4429bad21.png" width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179605691-55ee7e52-6f88-4423-86cd-0537c7db28a5.png" width="35%" height="35%"/>
