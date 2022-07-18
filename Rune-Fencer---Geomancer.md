@@ -21,3 +21,13 @@ To re-balance these jobs for the level 75 era, we have adjusted the stats on the
 <img src="https://user-images.githubusercontent.com/65316697/179606281-5988dd32-9b9f-4cbc-847a-c6affd4bcab5.png" width="35%" height="35%"/>
 <img src="https://user-images.githubusercontent.com/65316697/179606290-3d7d2666-2257-43ac-a581-a56559a35f20.png" width="35%" height="35%"/>
 <img src="https://user-images.githubusercontent.com/65316697/179606307-3f15e57d-3a3c-4896-929c-a6e307f5322f.png" width="35%" height="35%"/>
+
+#### Geomancer Relic Armor (Obtained through Dynamis)
+<img src="https://user-images.githubusercontent.com/65316697/179610641-349e8edb-ee2a-4ddb-b309-63c1c7167424.png width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179610654-a7ef00c1-ee5f-4a6d-a296-1fb9d479676d.png width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179610662-e28b7a58-c837-49f8-af8f-3d328889a14b.png width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179610685-e718e9ac-f6fa-4a58-a0db-8d86f590e3a6.png width="35%" height="35%"/>
+<img src="https://user-images.githubusercontent.com/65316697/179610696-bdd69e40-ac1e-40cf-98d6-501406233e03.png width="35%" height="35%"/>
+
+
+
