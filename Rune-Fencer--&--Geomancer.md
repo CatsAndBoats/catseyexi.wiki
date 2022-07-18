@@ -1,5 +1,5 @@
 ### Rune Fencer / Geomancer Information
-To re-balance these jobs for the level 75 era, we have adjusted the stats on their artifact/relic armor, and have come up with special ways to obtain them.
+In order to re-balance these jobs for level 75 era, we made the following adjustments to the stats of their corresponding artifact and relic armor sets, accompanied by alternate methods of obtaining them.
 
 #### Rune Fencer Artifact Armor (Obtained via Custom Quest)
 <img src="https://user-images.githubusercontent.com/65316697/179601091-1240b34a-b617-4e18-ae56-e14e3531a06b.png" width="35%" height="35%"/>
