@@ -1,5 +1,92 @@
 ### Rune Fencer / Geomancer Information
 In order to re-balance these jobs for level 75 era, we made the following adjustments to the stats of their corresponding artifact and relic armor sets, accompanied by alternate methods of obtaining them.
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Tal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Tal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-size:14.0pt;
+	font-weight:700;
+	border:.5pt solid windowtext;}
+.xl66
+	{font-size:14.0pt;
+	border:.5pt solid windowtext;}
+.xl67
+	{font-size:14.0pt;
+	border:.5pt solid windowtext;
+	background:#757171;
+	mso-pattern:black none;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Item |   | Zone
+-- | -- | --
+Futhark   Bandeau |   | Dynamis - San d'Oriah
+Futhark   Mitons |   | Dynamis - Bastok
+Futhark Boots |   | Dynamis - Windurst
+Futhark Coat |   | Dynamis - Jeuno
+Futhark   Trousers |   | Dynamis - Beaucedine
+  |   |  
+Bagua Galero |   | Dynamis - San d'Oriah
+Bagua   Mitaines |   | Dynamis - Bastok
+Bagua Sandals |   | Dynamis - Windurst
+Bagua Tunic |   | Dynamis - Jeuno
+Bagua Pants |   | Dynamis - Beaucedine
+
+
+
+</body>
+
+</html>
 
 #### Rune Fencer Artifact Armor (Obtained via Custom Quest)
 <img src="https://user-images.githubusercontent.com/65316697/179601091-1240b34a-b617-4e18-ae56-e14e3531a06b.png" width="35%" height="35%"/>
