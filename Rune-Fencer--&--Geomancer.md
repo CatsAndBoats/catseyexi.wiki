@@ -1,5 +1,6 @@
 ### Rune Fencer / Geomancer Information
 In order to re-balance these jobs for level 75 era, we made the following adjustments to the stats of their corresponding artifact and relic armor sets, accompanied by alternate methods of obtaining them.
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -13,7 +14,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/Tal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/Tal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -61,7 +61,6 @@ td
 	background:#757171;
 	mso-pattern:black none;}
 -->
-</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
