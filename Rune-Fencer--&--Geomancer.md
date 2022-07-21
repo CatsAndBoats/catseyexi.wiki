@@ -69,13 +69,13 @@ td
 
 Item |   | Zone
 -- | -- | --
-Futhark   Bandeau |   | Dynamis - San d'Oriah
+Futhark   Bandeau |   | Dynamis - San d'Oria
 Futhark   Mitons |   | Dynamis - Bastok
 Futhark Boots |   | Dynamis - Windurst
 Futhark Coat |   | Dynamis - Jeuno
 Futhark   Trousers |   | Dynamis - Beaucedine
   |   |  
-Bagua Galero |   | Dynamis - San d'Oriah
+Bagua Galero |   | Dynamis - San d'Oria
 Bagua   Mitaines |   | Dynamis - Bastok
 Bagua Sandals |   | Dynamis - Windurst
 Bagua Tunic |   | Dynamis - Jeuno
