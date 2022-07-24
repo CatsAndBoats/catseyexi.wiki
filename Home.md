@@ -49,4 +49,4 @@
 * [How Long Do I Need to Wait Between Chocobo Feedings?](https://github.com/CatsEyeXI/catseyexi/wiki/How-long-do-I-have-to-wait-between-Chocobo-Feeding%3F-(Chocobo-License-Quest))
 * [What are Mounts and How do I get one?](https://github.com/CatsEyeXI/catseyexi/wiki/What-are-Mounts-and-How-do-I-get-one%3F)
 * [My Guild Point Items are Not Being Accepted](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Guild-NPC-won't-Accept-my-Guild-Point-Items)
-* [Information Regarding Account Creation and Restrictions(https://github.com/CatsEyeXI/catseyexi/wiki/Information-Regarding-Account-Rules-and-Limitations)
+* [Information Regarding Account Creation and Restrictions](https://github.com/CatsEyeXI/catseyexi/wiki/Information-Regarding-Account-Rules-and-Limitations)
