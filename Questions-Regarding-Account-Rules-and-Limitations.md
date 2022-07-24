@@ -1,4 +1,4 @@
-### Account rules: 
+## Account rules: 
 
 **Q: What is a "Active" character?** 
 
