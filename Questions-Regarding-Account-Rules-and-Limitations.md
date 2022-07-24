@@ -4,7 +4,7 @@
 
 A: A active character is a character that is active within the server. Once you log into a character it then will be considered "active" 
 
-**Q: Can I have multiple accounts? **
+** Q: Can I have multiple accounts? **
 
 A: You are allowed upto 2 maximum in-game characters. This can either be one account with two active characters or two separate accounts with one on each!
 (No exception) 
