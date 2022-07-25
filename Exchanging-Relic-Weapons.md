@@ -35,4 +35,4 @@ To swap your relic weapon for another one you must do 2 trades at the correspond
 
 * Second, trade the corresponding base relic weapon from Dynamis to it to receive your prize.
 
-**Example:** You want Aegis. You go to Carpenters' Landing. You trade-in your Mandau plus 10 million gil to the nameless ??? spot. Then, you trade the base Relic Shield. You get the Aegis.
+**Example:** You want Aegis. You go to Carpenters' Landing. You trade-in your Mandau plus 5 million gil to the nameless ??? spot. Then, you trade the base Relic Shield. You get the Aegis.
