@@ -1,5 +1,3 @@
-# Rune Fencer Artifact Armor Quest
-
 ### Artifact #1 
 1. Talk to West Minstrel in Ru'Lude Gardens (H-9)
 2. Talk to Varado in South Gustaberg mountain (J-8)
