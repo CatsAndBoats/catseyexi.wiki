@@ -13,12 +13,11 @@
     - Go to Rolanberry Fields (K-10), click the ??? for a NM battle
     - After defeating the NM click the ??? again for a key item `Flask of fruiserum`.
     #### Rune of Wisdom
-    - Solve the cipher<details><summary>click for solution</summary>Click a ??? in Batatillia Downs (E-5) for a key item`Letter from Octavien`</details>
+    - Solve the cipher
     #### Rune of Courage
     - Go to Monastic Cavern (J-7), examine the ??? for a keyitem `Frost-encrusted flame gem`	
 3. Return to Caida in East Ronfaure (H-10) and turn in your key items
 4. You will obtain the Runeist bottes, Runeist trousers and, the Runeist coat.
-5. Zone and talk to Caida in East Ronfaure (H-10) again
 
 ### Artifact #5
 1. Go to Eastern Altepa Desert and speak to Babus at (F-10). 
