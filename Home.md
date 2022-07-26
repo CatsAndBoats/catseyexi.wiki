@@ -16,6 +16,7 @@
 ### Custom Content
 * [Unlocking GEO and RUN jobs](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
 * [Geomancer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
+* [Geomancer Magic Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Magic-Shop)
 * [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
 * [Destrier Beret / Chocobo Shirt](https://github.com/CatsEyeXI/catseyexi/wiki/Destrier-Beret---Chocobo-Shirt)
 * [Trust Magic](https://github.com/CatsEyeXI/catseyexi/wiki/Trust-Magic)
