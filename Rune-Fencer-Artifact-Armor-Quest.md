@@ -18,8 +18,10 @@
     - Go to Monastic Cavern (J-7), examine the ??? for a keyitem `Frost-encrusted flame gem`	
 3. Return to Caida in East Ronfaure (H-10) and turn in your key items
 4. You will obtain the Runeist bottes, Runeist trousers and, the Runeist coat.
+5. Zone and talk to Caida in East Ronfaure (H-10) again
 
 ### Artifact #5
-1. Go to Eastern Altepa Desert and speak to Babus at (F-10)
-2. 
-*work in progress*
+1. Go to Eastern Altepa Desert and speak to Babus at (F-10). 
+2. Inquire about the trial
+3. Trade Babus (F-10) a seal of Byakko, Genbu, Seiryu and, Suzaku
+4. You will obtain Runeist bandeau.
