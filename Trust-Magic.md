@@ -16,7 +16,6 @@ Tenzen | SAM | Records of Eminence | A| No|    |
 Mihli Aliapoh | WHM | Records of Eminence | B | No|    |
 Adelheid | SCH | Records of Eminence | B | No|    |
 Apururu (UC) | WHM/RDM |Unity, earn 5k accolades to unlock| A | No|    |
-Sylvie (UC) | GEO/WHM |Unity, earn 5k accolades to unlock| A | No |    |
 Kupipi | WHM | Trust: Windurst | B | No|    |
 Nanaa Mihgo | THF | Trust: Windurst, Rank 3 | A | Yes|ACC/STP bonus. Uses despoil    |
 Ajido-Marujido | BLM/RDM | Trust: Windurst, Rank 6 | C | No|    |
