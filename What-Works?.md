@@ -49,7 +49,8 @@ For the most part, everything works or is in the process of being implemented. P
 * [Puppetmaster](https://ffxiclopedia.fandom.com/wiki/Category:Jobs)
 * [Dancer](https://ffxiclopedia.fandom.com/wiki/Category:Jobs)
 * [Scholar](https://ffxiclopedia.fandom.com/wiki/Category:Jobs)
-* _Geomancer and Rune Fencer are currently under maintenance._
+* [Geomancer](https://ffxiclopedia.fandom.com/wiki/Category:Jobs)
+* [Rune Fencer](https://ffxiclopedia.fandom.com/wiki/Category:Jobs)
 
 ***
 
