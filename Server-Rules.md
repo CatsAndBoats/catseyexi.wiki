@@ -12,3 +12,11 @@
 10. Any form of AFK botting or automation is strictly forbidden. If you choose to use software like cure please or repeater, do
       understand that we will be keeping an eye on players, and you may be tested to make sure you are really there.
 11. If you suspect someone of cheating, REPORT TO GM DIRECTLY. Do not put them on blast. All that does is create drama, and alert the accused person to GM intervention. 
+
+**Rules for lotting at endgame events hosted by staff:**
+1. If you have a 75 for the item your are eligible to lot on the item. (If you are a nice person you pass the Zenith Mitts to the BLM if you are the WHM.)
+2. If no one has a 75 for an item, people who plan on leveling it can lot it.
+3. Dynamis/Limbus currency are not to be lotted and let it distribute itself. (Applies to Singles and 100s)
+4. Crafting materials can be lotted by anyone.
+5. Misc items not listed are usually free lot.
+6. If you provided the pop items you can solo lot on any one item it drops. For the rest the normal rules apply.
