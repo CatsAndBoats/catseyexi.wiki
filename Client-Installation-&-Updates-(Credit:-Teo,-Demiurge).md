@@ -1,5 +1,5 @@
 ### Option 1: CatsEyeXI Installer
-* Click the [link](https://drive.google.com/drive/folders/1UHGQFPY1oYOckiOkrmJ9Sjcd_wytLfrF) to be taken to the download page.
+* Click the [link](http://catseyexi.com/install) to be taken to the download page.
 * Download **both** files, and run the installer.
 
 ### Option 2: Manual Client Installation (Latest Retail Client)
