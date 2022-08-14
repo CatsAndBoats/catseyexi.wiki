@@ -8,7 +8,7 @@
 * [Frequently Asked Questions](https://github.com/CatsEyeXI/catseyexi/wiki/Frequently-Asked-Questions)
 * [Known Bugs](https://github.com/CatsEyeXI/catseyexi/wiki/Known-Bugs)
 * [Patch Notes](https://github.com/CatsEyeXI/catseyexi/wiki/Patch-Notes)
-* [New Player Guide by Toxic](https://docs.google.com/document/d/1A-LDqBM-hP6Sl2GsiqG9J1xx7fic4Xf9hb_Ar0PWqy0/edit)
+* [New Player Guide by Fallen](  https://docs.google.com/document/d/1lfXx73lj5dVxcpvq0_RJWLVTACJhVbjqyPHowtVIYlM/edit#)
 * [Crafting Guides by Graves](https://docs.google.com/spreadsheets/d/1giganDeEp04gQQofkQI1MasswaloKgjZXcf2o0m1rD0/edit?usp=sharing)
 
 ***
