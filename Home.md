@@ -7,6 +7,7 @@
 * [Ashita & Windower Setup](https://github.com/CatsEyeXI/catseyexi/wiki/Ashita-&-Windower-Setup-(Configuring-your-client)-(Credit:-Teo,-Demiurge))
 * [New Player Guide by Fallen](  https://docs.google.com/document/d/1lfXx73lj5dVxcpvq0_RJWLVTACJhVbjqyPHowtVIYlM/edit#)
 * [Crafting Guides by Graves](https://docs.google.com/spreadsheets/d/1giganDeEp04gQQofkQI1MasswaloKgjZXcf2o0m1rD0/edit?usp=sharing)
+* [Destrier Beret / Chocobo Shirt](https://github.com/CatsEyeXI/catseyexi/wiki/Destrier-Beret---Chocobo-Shirt)
 
 ***
 
@@ -18,7 +19,7 @@
 * [Geomancer Magic Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Magic-Shop)
 * [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
 
-#### Endgame
+#### Endgame (Activities, Drops and Gear)
 * [Domain Invasion](https://github.com/CatsEyeXI/catseyexi/wiki/Domain-Invasion)
 * [Weekly HNM Hunt System](https://github.com/CatsEyeXI/catseyexi/wiki/Weekly-HNM-Hunt-System)
 * [Synergy items](https://github.com/CatsEyeXI/catseyexi/wiki/Synergy-Items)
@@ -28,22 +29,28 @@
 * [Assault gear](https://github.com/CatsEyeXI/catseyexi/wiki/Assault-Gear)
 * [Augmenting Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Augmenting-Gear)
 * [Custom Loot Drops](https://github.com/CatsEyeXI/catseyexi/wiki/Custom-Loot-Drops)
+
+#### Custom Quests
 * [Unlocking a Myth | Mythic Weapon Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-a-Myth-(Custom-Mythic-Quest))
 * [Unlocking Mythic weaponskills](https://github.com/CatsEyeXI/catseyexi/wiki/Mythic-Weaponskills)
 * [Breaking Through | Aeonic Weaponskill Unlock](https://github.com/CatsEyeXI/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock)
+* [Earning Mercenary Badges](https://github.com/CatsEyeXI/catseyexi/wiki/Improvised-Mercenary-Ranking)
 
-* [Destrier Beret / Chocobo Shirt](https://github.com/CatsEyeXI/catseyexi/wiki/Destrier-Beret---Chocobo-Shirt)
+#### NPC's
+* [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
+* [Crystal Crunch (Crystal Exchanger)](https://github.com/CatsEyeXI/catseyexi/wiki/Crystal-Crunch-(Crystal-Exchanger))
+* [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
+
+#### Crafting Incentives
+* [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
+* [Crafting Rewards (Additional Trust Slots and Free Relic Weapon)](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Rewards-(Additional-Trust-Slots-&-Free-Relic-Weapon))
+
+#### Systems
 * [Trust Magic](https://github.com/CatsEyeXI/catseyexi/wiki/Trust-Magic)
 * [Extra Trust slots](https://github.com/CatsEyeXI/catseyexi/wiki/Extra-Trust-slots)
 * [Auction House Bot and How it Works](https://github.com/CatsEyeXI/catseyexi/wiki/Auction-House-Bot-(being-phased-out))
-* [Crafting Rewards (Additional Trust Slots and Free Relic Weapon)](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Rewards-(Additional-Trust-Slots-&-Free-Relic-Weapon))
-* [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
-* [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
 * [Custom commands](https://github.com/CatsEyeXI/catseyexi/wiki/Custom-Commands)
 * [Login Campaigns](https://github.com/CatsEyeXI/catseyexi/wiki/Login-Campaigns)
-* [Earning Mercenary Badges](https://github.com/CatsEyeXI/catseyexi/wiki/Improvised-Mercenary-Ranking)
-* [Crystal Crunch (Crystal Exchanger)](https://github.com/CatsEyeXI/catseyexi/wiki/Crystal-Crunch-(Crystal-Exchanger))
-* [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
 
 ***
 ### Frequently Asked Questions
