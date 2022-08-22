@@ -5,9 +5,6 @@
 * [Server Rules](https://github.com/CatsEyeXI/catseyexi/wiki/Server-Rules)
 * [Client Installation & Setup](https://github.com/CatsEyeXI/catseyexi/wiki/Client-Installation-&-Updates-(Credit:-Teo,-Demiurge))
 * [Ashita & Windower Setup](https://github.com/CatsEyeXI/catseyexi/wiki/Ashita-&-Windower-Setup-(Configuring-your-client)-(Credit:-Teo,-Demiurge))
-* [Frequently Asked Questions](https://github.com/CatsEyeXI/catseyexi/wiki/Frequently-Asked-Questions)
-* [Known Bugs](https://github.com/CatsEyeXI/catseyexi/wiki/Known-Bugs)
-* [Patch Notes](https://github.com/CatsEyeXI/catseyexi/wiki/Patch-Notes)
 * [New Player Guide by Fallen](  https://docs.google.com/document/d/1lfXx73lj5dVxcpvq0_RJWLVTACJhVbjqyPHowtVIYlM/edit#)
 * [Crafting Guides by Graves](https://docs.google.com/spreadsheets/d/1giganDeEp04gQQofkQI1MasswaloKgjZXcf2o0m1rD0/edit?usp=sharing)
 
@@ -46,11 +43,5 @@
 
 ***
 ### Frequently Asked Questions
-* [Do NM Timers Reset on Server Restart?](https://i.giphy.com/media/gOkawaguYNiSI/200.gif)
-* [How Do I Earn Gil?](https://github.com/CatsEyeXI/catseyexi/wiki/How-do-I-earn-gil%3F)
-* [Can I Make Relic Weapons](https://i.giphy.com/media/gOkawaguYNiSI/200.gif)
-* [Can I Make Mythic Weapons](https://i.giphy.com/media/gOkawaguYNiSI/200.gif)
-* [How Long Do I Need to Wait Between Chocobo Feedings?](https://github.com/CatsEyeXI/catseyexi/wiki/How-long-do-I-have-to-wait-between-Chocobo-Feeding%3F-(Chocobo-License-Quest))
-* [What are Mounts and How do I get one?](https://github.com/CatsEyeXI/catseyexi/wiki/What-are-Mounts-and-How-do-I-get-one%3F)
 * [My Guild Point Items are Not Being Accepted](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Guild-NPC-won't-Accept-my-Guild-Point-Items)
 * [Information Regarding Account Creation and Restrictions](https://github.com/CatsEyeXI/catseyexi/wiki/Information-Regarding-Account-Rules-and-Limitations)
