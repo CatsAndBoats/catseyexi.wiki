@@ -29,7 +29,7 @@ Note: _Windows users, you will likely be prompted by UAC (user account controlle
 ![Ashita Setup](https://i.imgur.com/f9sAd3P.png)
 
 ***
-### Using Windower
+### Using Windower (NOT SUPPORTED)
 For CatsEyeXI and other private servers, you will need some way to connect to the private server. Windower is one of these configurable game client launchers.
 
 Where can I get it, or what is Windower all about?
