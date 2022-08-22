@@ -10,3 +10,4 @@ The random augment pool does not consider the stats already on the armor/weapon 
 
 **Random Augment Pool**
 ![](https://i.imgur.com/31dlEK6.png)
+![image](https://user-images.githubusercontent.com/65316697/185999670-8f825796-8cad-41cc-ba2f-3ca229c974be.png)
