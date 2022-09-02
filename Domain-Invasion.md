@@ -3,7 +3,7 @@
 Based off the retail implementation, our domain invasion system will take players through several areas to engage in battle versus formidable foes. All players in the zone will be able to participate, whether they are grouped up or not. Trusts may also be used!
 
 ### Entry Points:
-* 	**Undulating Confluence**, Misareaux Coast (G-5), near Home Point #1
+* 	**Black Cloud**, Xarcabard (H-8), directly across Teleport-Vazhl crystal
 * 	**Dimensional Portals**: Crag of Holla, Dem, Mea
 * 	**Undulating Confluence**, Qufim Island (G-8), near Home Point #1
 
