@@ -4,8 +4,7 @@
 3. Report any misuse or abuse of the Auction House bot to GM's.
 4. Report any discrepancies on the AH that can be abused directly to a GM.
 5. Intentionally exploiting or crashing the server will result in a ban.
-6. You can have a total maximum of 2 characters, be it on separate accounts (1 per account) or 2 in one account. Be aware having 2 characters on the same account will make you unable to dualbox and we will not be deleting characters just becouse of your inability to read. 
-       (If you need a special accommodation, be prepared to plead your case)  If you are granted an exception YOU WILL BE CLOSELY MONITORED We do not want to see characters constantly on follow.
+6. You can have a total maximum of 2 characters, on separate accounts (1 per account). We will not be deleting characters just because of your inability to read. (If you need a special accommodation, be prepared to plead your case)  If you are granted an exception YOU WILL BE CLOSELY MONITORED We do not want to see characters constantly on follow.
 Make sure you read [This Article](https://github.com/CatsEyeXI/catseyexi/wiki/Information-Regarding-Account-Rules-and-Limitations) that covers most questions regarding character creation.
 7. Be respectful to others in the community.
 8. If you have an issue with someone, take it up with a GM
