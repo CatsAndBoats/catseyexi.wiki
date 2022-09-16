@@ -29,6 +29,7 @@
 * [Assault gear](https://github.com/CatsEyeXI/catseyexi/wiki/Assault-Gear)
 * [Augmenting Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Augmenting-Gear)
 * [Custom Loot Drops](https://github.com/CatsEyeXI/catseyexi/wiki/Custom-Loot-Drops)
+* [ZNM](https://github.com/CatsEyeXI/catseyexi/wiki/Zeni-Notorious-Monsters)
 
 #### Custom Quests
 * [Unlocking a Myth | Mythic Weapon Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-a-Myth-(Custom-Mythic-Quest))
