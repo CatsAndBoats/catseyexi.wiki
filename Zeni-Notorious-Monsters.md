@@ -1,4 +1,3 @@
-# Zeni Notorious Monsters
 Tier three and tier four monsters are customized. All are immune to bind, gravity, lullaby, silence, sleep and, slow. All are susceptible to stun and paralyze. All have rage timers. Each monster is weak to at least one element. These fights are balanced for twelve to eighteen players. Some will require alternative strategies and precise gameplay.
 ### Armed Gears
 Uses mighty strikes every two minutes.  
