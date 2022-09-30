@@ -1,4 +1,4 @@
-| Item |
+| Weapons |
 |     :---:    |
 [Barkborer](https://ffxiclopedia.fandom.com/wiki/Barkborer) |
 [Ermine's Tail](https://ffxiclopedia.fandom.com/wiki/Ermine%27s_Tail) |
@@ -9,8 +9,8 @@
 [Zaide](https://ffxiclopedia.fandom.com/wiki/Zaide) |
 [Zonure](https://ffxiclopedia.fandom.com/wiki/Zonure)|
 
-| Item | Price (Escha Beads) |  
-|     :---:    |     :---:      |
+| Equipment | 
+|     :---:    |
 [Antica Band](https://ffxiclopedia.fandom.com/wiki/Antica_Band) |
 [Antica Ring](https://ffxiclopedia.fandom.com/wiki/Antica_Ring) |
 [Gnole Crown](https://ffxiclopedia.fandom.com/wiki/Gnole_Crown) |
