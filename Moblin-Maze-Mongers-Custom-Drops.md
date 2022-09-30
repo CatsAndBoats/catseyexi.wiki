@@ -1,3 +1,31 @@
+Maze Mongers Loot has been redistributed to caskets around Vana'diel.
+All items have a potential to drop in any of these zones:
+
+| MMM Zones |
+|     :---:    |
+The Boyahda Tree |
+Upper Delkfutts Tower |
+Ranguemont Pass |
+Bostaunieux Oubliette |
+Toraimarai Canal |
+Zeruhn Mines |
+Korroloka Tunnel |
+Kuftal Tunnel |
+Sea Serpent Grotto |
+The Shrine Of Ruavitau |
+King Ranperres Tomb |
+Dangruf Wadi |
+Inner Horutoto Ruins |
+Ordelles Caves |
+Outer Horutoto Ruins |
+The Eldieme Necropolis |
+Gusgen Mines |
+Crawlers Nest |
+Maze Of Shakhrami |
+Garlaige Citadel |
+Feiyin |
+Labyrinth Of Onzozo |
+
 | Weapons |
 |     :---:    |
 [Barkborer](https://ffxiclopedia.fandom.com/wiki/Barkborer) |
