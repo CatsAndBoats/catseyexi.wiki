@@ -28,6 +28,7 @@
 * [Salvage gear](https://github.com/CatsEyeXI/catseyexi/wiki/Salvage-Gear)
 * [Assault gear](https://github.com/CatsEyeXI/catseyexi/wiki/Assault-Gear)
 * [Augmenting Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Augmenting-Gear)
+* [Moblin Maze Mongers](https://github.com/CatsEyeXI/catseyexi/wiki/Moblin-Maze-Mongers-Custom-Drops)
 * [Custom Loot Drops](https://github.com/CatsEyeXI/catseyexi/wiki/Custom-Loot-Drops)
 * [ZNM](https://github.com/CatsEyeXI/catseyexi/wiki/Zeni-Notorious-Monsters)
 
