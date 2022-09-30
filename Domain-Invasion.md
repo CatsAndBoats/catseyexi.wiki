@@ -48,6 +48,7 @@ Upon downing each boss, players will be rewarded with a random amount of escha b
 | Item | Price (Escha Beads) |  
 |     :---:    |     :---:      |
 Pearlscale | 250 |
+Siren's hair | 5000 |
 Teleport ring: Holla | 5000 |
 Teleport ring: Mea | 5000 |
 Teleport ring: Dem | 5000 |
