@@ -69,5 +69,5 @@ Smithy's torque | 15000 |
 Goldsmith's torque | 15000 |
 Boneworker's torque | 15000 |
 Weaver's torque | 15000 |
-Fylgja torque +1 | 15000 |
+Fylgja torque +1 | 25000 |
 Aeonic Weaponskills | 50000 |
