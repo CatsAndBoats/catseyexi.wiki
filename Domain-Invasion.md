@@ -43,5 +43,9 @@ _**NOTE:** Players can use the !whereisdi command to determine the current locat
 *	???
 
 ### ****Reward Information:****
-Upon downing each boss, players will be rewarded with a random amount of escha beads which can be stored up to a maximum of 65,535. These beads can be redeemed for consumables, items and weaponskills by Nolan, Norg (I-7). Please see Nolan for specific reward items, as these will likely be continually added to. 
+Upon downing each boss, players will be rewarded with a random amount of escha beads which can be stored up to a maximum of 65,535. These beads can be redeemed for consumables, items and weaponskills by Nolan, Norg (I-7). 
+
+| Item | Price (Escha Beads) |  
+|     :---:    |     :---:      |
+Pearlscale | 250 |
 
