@@ -6,7 +6,7 @@
 * [Client Installation & Setup](https://github.com/CatsEyeXI/catseyexi/wiki/Client-Installation-&-Updates-(Credit:-Teo,-Demiurge))
 * [Ashita & Windower Setup](https://github.com/CatsEyeXI/catseyexi/wiki/Ashita-&-Windower-Setup-(Configuring-your-client)-(Credit:-Teo,-Demiurge))
 * [New Player Guide by Fallen](  https://docs.google.com/document/d/1lfXx73lj5dVxcpvq0_RJWLVTACJhVbjqyPHowtVIYlM/edit#)
-* [Crafting Guides by Graves](https://docs.google.com/spreadsheets/d/1giganDeEp04gQQofkQI1MasswaloKgjZXcf2o0m1rD0/edit?usp=sharing)
+* [Crafting Guides by Graves Alchemy by Kurma](https://docs.google.com/spreadsheets/d/1giganDeEp04gQQofkQI1MasswaloKgjZXcf2o0m1rD0/edit?usp=sharing)
 * [Destrier Beret / Chocobo Shirt](https://github.com/CatsEyeXI/catseyexi/wiki/Destrier-Beret---Chocobo-Shirt)
 
 ***
