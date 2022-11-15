@@ -57,6 +57,7 @@
 
 ***
 ### Frequently Asked Questions
+* [Does 'x' BCNM Work?](https://docs.google.com/spreadsheets/d/1Liwc07jpFnSjLlF78Q2ey42DajsKwFRA)
 * [Which NM's have Time of Death Persistence](https://github.com/CatsEyeXI/catseyexi/wiki/NM-Time-of-Death-Persistence)
 * [My Guild Point Items are Not Being Accepted](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Guild-NPC-won't-Accept-my-Guild-Point-Items)
 * [Information Regarding Account Creation and Restrictions](https://github.com/CatsEyeXI/catseyexi/wiki/Information-Regarding-Account-Rules-and-Limitations)
