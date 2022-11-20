@@ -32,6 +32,7 @@
 * [Moblin Maze Mongers](https://github.com/CatsEyeXI/catseyexi/wiki/Moblin-Maze-Mongers-Custom-Drops)
 * [Custom Loot Drops](https://github.com/CatsEyeXI/catseyexi/wiki/Custom-Loot-Drops)
 * [ZNM](https://github.com/CatsEyeXI/catseyexi/wiki/Zeni-Notorious-Monsters)
+* [Custom HNM System](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-HNM-System)
 
 #### Custom Quests
 * [Unlocking a Myth | Mythic Weapon Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-a-Myth-(Custom-Mythic-Quest))
