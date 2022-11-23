@@ -633,8 +633,8 @@ https://github.com/CatsAndBoats/catseyexi/tree/mods/scripts/globals/weaponskills
 | Old       | New          | 
 | ------------- |:-------------:| 
 |  `params.ftp100 = 2.5`   | `params.ftp100 = 3.5` | 
-|  `params.ftp100 = 2.75`   | `params.ftp100 = 9.5` | 
-|  `params.ftp100 = 3`  | `params.ftp100 = 12.5`   |   
+|  `params.ftp200 = 2.75`   | `params.ftp100 = 9.5` | 
+|  `params.ftp300 = 3`  | `params.ftp100 = 12.5`   |   
 </details>
 
 
