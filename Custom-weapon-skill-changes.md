@@ -427,44 +427,35 @@ https://github.com/CatsAndBoats/catseyexi/tree/mods/scripts/globals/weaponskills
 </details>
 
 ### Great Sword
-<details><summary>  </summary>
+<details><summary> Resolution </summary>
 
-* 
-* 
-* 
-* 
+* Raised FTP Mod.
+* Raised ATK Mod.
+* Raised STR Mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+| `FTP100: 0.7` | `FTP100: 0.8` |
+| `FTP200: 0.8` | `FTP200: 0.9` | 
+| `FTP300: 0.9` | `FTP300: 1.0` | 
+| `ATK100: 0.85` | `ATK100: 1.1` | 
+| `ATK200: 0.85` | `ATK200: 1.1` | 
+| `ATK300: 0.85` | `ATK300: 1.1` |
+| `STR Modifier: 0.5` | `STR Modifier: 0.85` | 
+
 
 </details>
-<details><summary>  </summary>
+<details><summary> Scourge </summary>
 
-* 
-* 
-* 
-* 
+* Can Critical Hit
 
 | Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+| ------------- |:-------------:|
+| `Can Crit: False` | `Can Crit: True` |
+| `CRIT100: 0.0` | `CRIT100: 1.0` |
+| `CRIT200: 0.0` | `CRIT200: 1.0` |
+| `CRIT300: 0.0` | `CRIT300: 1.0` |
+
 
 </details>
 <details><summary>  </summary>
@@ -632,71 +623,59 @@ https://github.com/CatsAndBoats/catseyexi/tree/mods/scripts/globals/weaponskills
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  `params.ftp100 = 2.5`   | `params.ftp100 = 3.5` | 
-|  `params.ftp200 = 2.75`   | `params.ftp100 = 9.5` | 
-|  `params.ftp300 = 3`  | `params.ftp100 = 12.5`   |   
+|  `params.ftp100 = 2.5` | `params.ftp100 = 3.5` | 
+|  `params.ftp200 = 2.75`| `params.ftp100 = 9.5` | 
+|  `params.ftp300 = 3` | `params.ftp100 = 12.5`  | 
+
+> 11/27/2022 Revision:
+
+| Old       | New          | 
+| ------------- |:-------------:| 
+|  `params.ftp100 = 2.5` | `params.ftp100 = 3.5` | 
+|  `params.ftp200 = 2.75`| `params.ftp100 = 3.7` | 
+|  `params.ftp300 = 3` | `params.ftp100 = 4.0` | 
+  
 </details>
 
 
 ### Marksmanship
-<details><summary>  </summary>
+<details><summary> Last Stand </summary>
 
-* 
-* 
-* 
-* 
+* Raised FTP Mod.
+* Raised AGI Mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `FTP100: 2.0`        | `FTP100: 2.7 `| 
+|  `FTP200: 2.125`      | `FTP200: 2.8` |   
+|  `FTP300: 2.25`       | `FTP300: 3.0` |   
+|  `AGI Modifier: 0.00` | `AGI Modifier: 0.98` |                                     
+
 
 </details>
-<details><summary>  </summary>
+<details><summary> Detonator </summary>
 
-* 
-* 
-* 
-* 
+* Raised FTP Mod.
+* Raised AGI Mod.
+
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+| `FTP100: 1.5`       | `FTP100: 2.0`| 
+| `FTP200: 2.0`       | `FTP200: 2.75`|   
+| `FTP300: 2.5`       | `FTP300: 3.0` |   
+| `AGI Modifier: 0.3` |  `AGI Modifier: 0.7` |                                     
 
 </details>
-<details><summary>  </summary>
+<details><summary> Coronach </summary>
 
-* 
-* 
-* 
-* 
+* Raised AGI Mod.
+* Raised DEX Mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+| `AGI Modifier: 0.4` | `AGI Modifier: 0.6` |
+| `DEX Modifier: 0.4` | `DEX Modifier: 0.6` |
 
 </details>
 <details><summary>  </summary>
@@ -756,44 +735,41 @@ https://github.com/CatsAndBoats/catseyexi/tree/mods/scripts/globals/weaponskills
 </details>
 
 ### Scythe
-<details><summary>  </summary>
+<details><summary> Entropy </summary>
 
-* 
-* 
-* 
-* 
+* Raised FTP Mod.
+* Raised INT Mod.
+* Raised ATK Mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+| `FTP100: 0.5`  | `FTP100: 1.2` | 
+| `FTP200: 0.5`  | `FTP200: 1.4` |   
+| `FTP300: 0.5`  | `FTP300: 1.5` |   
+| `INT Modifier: 0.4` | `INT Modifier: 0.85` |                                     
+| `ATK100: 1.0` | `ATK100: 1.3` |
+| `ATK200: 1.0` | `ATK200: 1.4` |
+| `ATK300: 1.0` | `ATK300: 1.5` |
 
 </details>
-<details><summary>  </summary>
+<details><summary> Catastrophe </summary>
 
-* 
-* 
-* 
-* 
+* Raised INT Mod.
+* Raised STR Mod.
+* Raised Atk Mod.
+* Can Critical Hit.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+| `INT Modifier: 0.4` | `INT Modifier: 0.5` | 
+| `STR Modifier: 0.4` | `STR Modifier: 0.5` |   
+| `ATK100: 1.0` | `ATK100: 1.1` |   
+| `ATK200: 1.0` | `ATK200: 1.1` |                                     
+| `ATK300: 1.0` | `ATK300: 1.1` |
+| `Can Critical Hit: False` | `Can Critical Hit: True` |
+| `CRIT100: 0.0 ` | `CRIT100: 1.0`  |
+| `CRIT200: 0.0`  | `CRIT200: 1.0`  |
+| `CRIT300: 0.0`  | `CRIT300: 1.0`  |
 
 </details>
 <details><summary>  </summary>
