@@ -1,3 +1,5 @@
+# Please be aware that CatsEyeXI now has a one-step Launcher available at www.catseyexi.com/install
+
 If you are looking for how to install or patch the client, please visit this WIKI page.
 
 ### Configuring your launcher: Ashita | Windower | Custom
