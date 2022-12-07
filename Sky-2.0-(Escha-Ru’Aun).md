@@ -1,4 +1,4 @@
-# Sky 2.0 (Escha Ru’Aun)
+
 
 ### Overview:
 Sky 2.0 offers a remixed perspective on the traditional Sky Gods: Byakko, Genbu, Seiryu, Suzaku and Kirin. These monsters have been buffed from their original versions and have been completely redesigned to include custom abilities and mechanics. The battles are designed to challenge alliances of 15-18 geared and coordinated players.
