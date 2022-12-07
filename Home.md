@@ -20,6 +20,7 @@
 * [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
 
 #### Endgame (Activities, Drops and Gear)
+* [Sky 2.0](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun))
 * [Custom Weapon Skill changes](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-weapon-skill-changes)
 * [Domain Invasion](https://github.com/CatsEyeXI/catseyexi/wiki/Domain-Invasion)
 * [Weekly HNM Hunt System](https://github.com/CatsEyeXI/catseyexi/wiki/Weekly-HNM-Hunt-System)
