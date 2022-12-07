@@ -1,5 +1,7 @@
 ### Installation
-The CatsEyeXI client installer is distributed as a single executable file at the following location: https://www.catseyexi.com/install.
+The CatsEyeXI client installer is distributed as a single executable file at the following location: 
+https://www.catseyexi.com/install.
+
 After launching setup, you will be prompted to install several pre-requisites, these are all required for proper operation.
 The pre-requisites consist of Visual Studio runtimes (required for Final Fantasy XI), .NET 3.1 runtime (required for Launcher) and Git for Windows (the heart of the client).
 
