@@ -3,7 +3,7 @@
 * [What Works?](https://github.com/CatsEyeXI/catseyexi/wiki/What-Works%3F)
 * [Server Information](https://github.com/CatsEyeXI/catseyexi/wiki/Server-Information)
 * [Server Rules](https://github.com/CatsEyeXI/catseyexi/wiki/Server-Rules)
-* [Client Installation](https://github.com/CatsEyeXI/catseyexi/wiki/Client-Installation-&-Updates-(Credit:-Teo,-Demiurge))
+* [Client Installation](https://github.com/CatsAndBoats/catseyexi/wiki/Client-Installation-&-Updates)
 * [Legacy Ashita & Windower Setup](https://github.com/CatsEyeXI/catseyexi/wiki/Ashita-&-Windower-Setup-(Configuring-your-client)-(Credit:-Teo,-Demiurge))
 * [New Player Guide by Fallen](  https://docs.google.com/document/d/1lfXx73lj5dVxcpvq0_RJWLVTACJhVbjqyPHowtVIYlM/edit#)
 * [Crafting Guides by Graves with help from Kurma](https://docs.google.com/spreadsheets/d/1giganDeEp04gQQofkQI1MasswaloKgjZXcf2o0m1rD0/edit?usp=sharing)
