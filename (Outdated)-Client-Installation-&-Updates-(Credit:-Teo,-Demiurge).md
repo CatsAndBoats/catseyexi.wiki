@@ -1,3 +1,5 @@
+# These procedures are now outdated! Download the New CatsEyeXI Launcher from www.catseyexi.com/install
+
 ### Option 1: CatsEyeXI Installer
 * Click the [link](http://catseyexi.com/install) to be taken to the download page.
 * Download **both** files, and run the installer.
