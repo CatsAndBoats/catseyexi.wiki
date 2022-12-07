@@ -8,7 +8,9 @@ Following a successful installation, a shortcut to the Launcher will be created 
 
 ### Game Launcher
 The CatsEyeXI Client is built from the ground up using the Git protocol and broken up into 2 separate repositories:
+
 1.The “main” game installation, located in ‘catseyexi-client’. This covers both Ashita and the sandbox deployment of Final Fantasy XI.
+
 2.The optional “FFXI-HD” repository in ‘catseyexi-client\Ashita\polplugins\DATs\ffxi-hd’, which is downloaded only when checking the HD checkbox.
 
 ### Automatic Updates
