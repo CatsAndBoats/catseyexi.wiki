@@ -1,4 +1,4 @@
-# Please be aware that CatsEyeXI now has a one-step Launcher available at www.catseyexi.com/install
+# Please be aware that CatsEyeXI now has a one-step Launcher available at www.catseyexi.com/install. Windower is not supported. You are on your own.
 
 If you are looking for how to install or patch the client, please visit this WIKI page.
 
