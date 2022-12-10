@@ -17,13 +17,10 @@
 
 ### !chef 
 * Grants the player a food item of their choosing in exchange for gil. Available foods are:
-* Melon Pie = 2,400g
-* Jack-o`-Lantern - 3,000g
-* Yagudo Drink - 4,000g
-* Sole Sushi - 6,000g
-* Meatkabob - 6,000g
-* Tavnazian Taco - 60,000g
-* Behemoth Steak - 80,000g
+
+![image](https://user-images.githubusercontent.com/67700789/206823454-125ab30c-1596-4237-a70f-8ed107aa2892.png)
+![image](https://user-images.githubusercontent.com/67700789/206823479-75a512ce-ebc8-4c34-ac44-2d96ea0550b9.png)
+
 
 ### !signet
 * Grants effect of Signet on the player and earn the following benefits:
