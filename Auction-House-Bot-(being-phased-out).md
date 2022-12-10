@@ -2,4 +2,4 @@ Our Auction House Bot is based off of the open source project known as pydarksta
 
 Generally speaking, if you see items listed with a quantity of '3', it's a safe bet that this item is being stocked by the AH bot, known as 'Stocker' in the auction history. 
 
-The auction house bot no longer will buy player items. It will eventually be phased out completely.
+**The auction house bot no longer will buy player items.**
