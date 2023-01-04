@@ -68,3 +68,9 @@ One person is allowed two active characters maximum.
 
 A: This is a violation of our rule. You are exceeding the maximum account character limit. You are also using these characters in a unfair advantage to benefit yourself and this will result in jail and or account locking at the GMs discretion.
 This is a draft feel free to take some of these and share them
+
+***
+
+**Q: Can I log into my friend's account?** 
+
+A: No, this poses a risk to overall server economy health. Any players caught violating this rule will have actions taken against them.
