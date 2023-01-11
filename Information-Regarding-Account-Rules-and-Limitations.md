@@ -67,7 +67,6 @@ One person is allowed two active characters maximum.
 **Q: I have multiple active characters to collect event items and points for the login campaign. I do not play these characters other than this. Why am I being asked to remove them?** 
 
 A: This is a violation of our rule. You are exceeding the maximum account character limit. You are also using these characters in a unfair advantage to benefit yourself and this will result in jail and or account locking at the GMs discretion.
-This is a draft feel free to take some of these and share them
 
 ***
 
