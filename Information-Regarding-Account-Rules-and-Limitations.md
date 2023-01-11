@@ -79,12 +79,9 @@ A: No, this poses a risk to overall server health. Any players caught violating 
 
 **Q: Why does the Goblin Mystery Box hand out out of era items?** 
 
-A: 
-```
-The goblin box pulls item flags directly from a table in the database, item flags are a binary mask, expressed as a decimal number.
+A: The goblin box pulls item flags directly from a table in the database, item flags are a binary mask, expressed as a decimal number.
 To remove them would mean manually turning off the correct bits (and ONLY those bits) of each entry in the table.
 To do this, you need to do some math, however, you would still have to go through 40.000+ items one by one.
 This is because only certain items have a "level" attached to them. Those are already removed though.
 Some items, while very rare, do happen to be in era, so to say. We don't have "dates of introduction" in the database. 
 So we would have to do some research on about 10k items.
-```
