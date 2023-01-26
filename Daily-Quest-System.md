@@ -1,0 +1,226 @@
+
+![214703644-ff3c8dba-783d-4116-aff7-1e2d71b57622](https://user-images.githubusercontent.com/108164867/214758046-c94318eb-150a-4f14-8dbb-d55c3cf37f6f.jpg)
+
+Introducing the new custom daily quest system! Players can complete up to five quests every real life day and earn Obsidian Fragments, a unique currency that can be exchanged for rewards. Quests will reset every day at jp midnight (10 am eastern time)
+
+### Getting Started 
+
+---
+
+Speak with one of the five goblin npcs in Lower Jeuno (H-8) to take on the daily quests.
+
+|  **NPC**      | **REWARD**         | **OBJECTIVE**|
+| ------------- |:-------------:|    :-------------:               |
+| Fishstix | 100 Obsidian Fragments | Find a “secret” treasure chest in a random zone |
+|  Murdoc    |   200 Obsidian Fragments |Kill a random amount of a certain random type of mob in a random zone|
+|  Mistrix       |      300 Obsidian Fragments| Craft a random signed normal quality item |
+|  Saltlik |  400 Obsidian Fragments  | Kill a random NM from a random zone |
+|  Beetrix  | 500 Obsidian Fragments | Trade a certain R/Ex item obtained from a random zone |
+
+### Rewards
+
+---
+
+#### Obsidian Fragments
+Obsidian Fragments are awarded to the player upon completion of a daily quest. These can be exchanged with Gronk in Lower Jeuno (H-8). To obtain endgame reward items you must have cleared that content before and obtained the title granted. 
+
+|  **REWARD**  | **TITLE**       |  
+| :-------------: |:-------------:| 	
+|  Apoc Nigh earrings| `Breaker of the Chains`|
+|	COP rings     | `Averter of the Apocalypse`          |
+| Divine Might earrings| `Pentacide Perpetrator`|
+
+</details>
+<details><summary> Reward Table, click to open </summary>             
+
+
+|  **OBSIDIAN FRAGMENTS**  | **REWARD**       |    **TITLE REQUIRED**         |
+|:-------------: |:-------------:| 	:-------------:|
+|	700      | Vile Elixir               |                           |
+|   800      | Battledore                |                           |
+|   800      | Charm Wand                |                           |
+|   800      | Chocobo Wand              |                           |
+|   800      | Dream Bell                |                           |
+|   800      | Lotus Katana              |                           |
+|   800      | Pitchfork                 |                           |
+|   800      | Shinai                    |                           |
+|   800      | Trick Staff               |                           |
+|   900      | Vile Elixir +1            |                           |
+|   1500     | Cloudy Orb                |                           |
+|   1500     | Hi-Elixir                 |                           |
+|   1500     | Burning Hakutaku Eye      |                           |
+|   1500     | Damp Hakutaku Eye         |                           |
+|   1500     | Earthen Hakutaku Eye      |                           |
+|   1500     | Golden Hakutaku Eye       |                           |
+|   1500     | Wooden Hakutaku Eye       |                           |
+|   2000     | Cobra Cap                 |                           |
+|   2000     | Cobra Harness             |                           |
+|   2000     | Cobra Mittens             |                           |
+|   2000     | Cobra Subligar            |                           |
+|   2000     | Cobra Leggings            |                           |
+|   2000     | Cobra Hat                 |                           |
+|   2000     | Cobra Robe                |                           |
+|   2000     | Cobra Gloves              |                           |
+|   2000     | Cobra Trews               |                           |
+|   2000     | Cobra Crackows            |                           |
+|   2000     | Fourth Haube              |                           |
+|   2000     | Fourth Brunne             |                           |
+|   2000     | Fourth Hentzes            |                           |
+|   2000     | Fourth Schoss             |                           |
+|   2000     | Fourth Schuhs             |                           |
+|   2000     | Iron Ram Sallet           |                           |
+|   2000     | Iron Ram Hauberk          |                           |
+|   2000     | Iron Ram Dastanas         |                           |
+|   2000     | Iron Ram Hose             |                           |
+|   2000     | Iron Ram Greaves          |                           |
+|   3000     | Novennial Ring            |                           |
+|   3000     | Sky Orb                   |                           |
+|   3000     | Dinner Hose               |                           |
+|   3000     | Dinner Jacket             |                           |
+|   3000     | Witch Hat                 |                           |
+|   3000     | Lord's Yukata             |                           |
+|   3000     | Lady's Yukata             |                           |
+|   3000     | Onago Yukata              |                           |
+|   3000     | Onnagimi Yukata           |                           |
+|   3000     | Onnagusa Yukata           |                           |
+|   3000     | Onoko Yukata              |                           |
+|   3000     | Omina Yukata              |                           |
+|   3000     | Otoko Yukata              |                           |
+|   3000     | Otokogusa Yukata          |                           |
+|   3000     | Nomad Cap                 |                           |
+|   3000     | Trumpet Shell             |                           |
+|   3000     | Cobalt Ore                |                           |
+|   3000     | Wolfram Steel             |                           |
+|   4500     | Amir Puggaree             |                           |
+|   4500     | Amir Korazin              |                           |
+|   4500     | Amir Kolluks              |                           |
+|   4500     | Amir Dirs                 |                           |
+|   4500     | Amir Boots                |                           |
+|   4500     | Pahluwan Qalansuwa        |                           |
+|   4500     | Pahluwan Khazagand        |                           |
+|   4500     | Pahluwan Dastanas         |                           |
+|   4500     | Pahluwan Seraweels        |                           |
+|   4500     | Pahluwan Crackows         |                           |
+|   4500     | Yigit Turban              |                           |
+|   4500     | Yigit Gomlek              |                           |
+|   4500     | Yigit Gages               |                           |
+|   4500     | Yigit Seraweels           |                           |
+|   4500     | Yigit Crackows            |                           |
+|   4500     | Star Orb                  |                           |
+|   4500     | Custom Gilet              |                           |
+|   4500     | Custom Trunks             |                           |
+|   4500     | Hume Gilet                |                           |
+|   4500     | Hume Trunks               |                           |
+|   4500     | Custom Top                |                           |
+|   4500     | Custom Shorts             |                           |
+|   4500     | Hume Top                  |                           |
+|   4500     | Hume Shorts               |                           |
+|   4500     | Elder Gilet               |                           |
+|   4500     | Elder Trunks              |                           |
+|   4500     | Galka Gilet               |                           |
+|   4500     | Galka Trunks              |                           |
+|   4500     | Elvaan Gilet              |                           |
+|   4500     | Elvaan Trunks             |                           |
+|   4500     | Magna Gilet               |                           |
+|   4500     | Magna Trunks              |                           |
+|   4500     | Elvaan Top                |                           |
+|   4500     | Elvaan Shorts             |                           |
+|   4500     | Magna Top                 |                           |
+|   4500     | Magna Shorts              |                           |
+|   4500     | Savage Top                |                           |
+|   4500     | Savage Shorts             |                           |
+|   4500     | Mithra Top                |                           |
+|   4500     | Mithra Shorts             |                           |
+|   4500     | Tarutaru Maillot          |                           |
+|   4500     | Tarutaru Trunks           |                           |
+|   4500     | Wonder Maillot            |                           |
+|   4500     | Wonder Trunks             |                           |
+|   4500     | Wonder Top                |                           |
+|   4500     | Wonder Shorts             |                           |
+|   4500     | Tarutaru Top              |                           |
+|   4500     | Tarutaru Shorts           |                           |
+|   4500     | Behemoth Suit             |                           |
+|   4500     | Behemoth Masque           |                           |
+|   4500     | Wyrmking Suit             |                           |
+|   4500     | Wyrmking Masque           |                           |
+|   5000     | Comet Orb                 |                           |
+|   5000     | Chocobo Companion         |                           |
+|   5000     | Tiger Companion           |                           |
+|   5000     | Crab Companion            |                           |
+|   5000     | Bomb Companion            |                           |
+|   5000     | Sheep Companion           |                           |
+|   5000     | Crawler Companion         |                           |
+|   5000     | Beetle Companion          |                           |
+|   5000     | Magic Pot Companion       |                           |
+|   5000     | Tulfaire Companion        |                           |
+|   5000     | Xzomit Companion          |                           |
+|   5000     | Hippogryph Companion      |                           |
+|   5000     | Spheroid Companion        |                           |
+|   5000     | Coeurl Companion          |                           |
+|   5000     | Dhalmel Companion         |                           |
+|   5000     | Doll Companion            |                           |
+|   5000     | Buffalo Companion         |                           |
+|   6000     | Allied ring               |                           |
+|   6000     | Moon Orb                  |                           |
+|   6000     | Eerie Cloak               |                           |
+|   6000     | Redeyes                   |                           |
+|   8000     | Red Crab Companion        |                           |
+|   8000     | Morbol Companion          |                           |
+|   8000     | Moogle Companion          |                           |
+|   8000     | Warmachine Companion      |                           |
+|   8000     | Goobbue Companion         |                           |
+|   8000     | Raaz Companion            |                           |
+|   8000     | Adamantoise Companion     |                           |
+|   8000     | Wivre Companion           |                           |
+|   9000     | Askar Zucchetto           |                           |
+|   9000     | Askar Korazin             |                           |
+|   9000     | Askar Manopolas           |                           |
+|   9000     | Askar Dirs                |                           |
+|   9000     | Askar Gambieras           |                           |
+|   9000     | Denali Bonnet             |                           |
+|   9000     | Denali Jacket             |                           |
+|   9000     | Denali Wristbands         |                           |
+|   9000     | Denali Kecks              |                           |
+|   9000     | Denali Gamashes           |                           |
+|   9000     | Goliard Chapeau           |                           |
+|   9000     | Goliard Saio              |                           |
+|   9000     | Goliard Cuffs             |                           |
+|   9000     | Goliard Trews             |                           |
+|   9000     | Goliard Clogs             |                           |
+|   9000     | Kupofried's Ring          |                           |
+|   9000     | White Rarab Cap +1        |                           |
+|   10000    | Red Raptor Companion      |                           |
+|   10500    | Sweet Tea                 |                           |
+|   10500    | Savory Shank              |                           |
+|   10500    | Red Pondweed              |                           |
+|   10500    | Raja's Ring               |`Averter of the Apocalypse`|
+|   10500    | Tamas Ring                |`Averter of the Apocalypse`|
+|   10500    | Sattva Ring               |`Averter of the Apocalypse`|
+|   10500    | Static Earring            |`Breaker of the Chains`    |
+|   10500    | Magnetic Earring          |`Breaker of the Chains`    |
+|   10500    | Hollow Earring            |`Breaker of the Chains`    |
+|   10500    | Ethereal Earring          |`Breaker of the Chains`    |
+|   10500    | Knight's Earring          |`Pentacide Perpetrator`    |
+|   10500    | Abyssal Earring           |`Pentacide Perpetrator`    |
+|   10500    | Beastly Earring           |`Pentacide Perpetrator`    |
+|   10500    | Bushinomimi               |`Pentacide Perpetrator`    |
+|   10500    | Suppanomimi               |`Pentacide Perpetrator`    |
+|   15000    | Novennial Coat            |                           |
+|   15000    | Novennial Hose            |                           |
+|   15000    | Novennial Dress           |                           |
+|   15000    | Novennial Boots           |                           |
+|   15000    | Decennial Coat            |                           |
+|   15000    | Decennial Crown           |                           |
+|   15000    | Decennial Tights          |                           |
+|   15000    | Decennial Dress           |                           |
+|   15000    | Decennial Tiara           |                           |
+|   15000    | Decennial Hose            |                           |
+|   15000    | Spectral Chair Companion  |                           |
+|   15000    | Levitus Key               |                           |
+|   15000    | Golden Bomb Companion     |                           |
+|   15000    | Iron Giant Companion      |                           |
+|   30000    | Tidal Talisman            |                           |
+|   30000    | Byakko Companion          |                           |
+|   50000    | Ixion Companion           |                           |
+
+</details>
