@@ -13,6 +13,7 @@
 
 ### Custom Content
 #### Jobs
+* [Daily Quest System](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)
 * [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
 * [Unlocking GEO and RUN jobs](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
 * [Geomancer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
