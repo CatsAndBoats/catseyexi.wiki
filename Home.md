@@ -13,7 +13,6 @@
 
 ### Custom Content
 #### Jobs
-* [Daily Quest System](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)
 * [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
 * [Unlocking GEO and RUN jobs](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
 * [Geomancer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
@@ -38,6 +37,7 @@
 * [Custom HNM System](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-HNM-System)
 
 #### Custom Quests
+* [Daily Quest System](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)
 * [Unlocking a Myth | Mythic Weapon Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-a-Myth-(Custom-Mythic-Quest))
 * [Unlocking Mythic weaponskills](https://github.com/CatsEyeXI/catseyexi/wiki/Mythic-Weaponskills)
 * [Breaking Through | Aeonic Weaponskill Unlock](https://github.com/CatsEyeXI/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock)
