@@ -54,4 +54,4 @@ Ygnas | WHM | GM Test only | A | Yes|  GM only  |
 Leonoyne | DRK/BLM | GM Test only | A | Yes| GM only   |
 
 
-[All working Trusts on CatsEyeXI](https://docs.google.com/spreadsheets/d/1DC3PhGhK8n-hNsOSLn1TRvahiMHWMSi62yICTbSOz-g/edit?usp=sharing)
+[All working Trusts on CatsEyeXI](https://docs.google.com/spreadsheets/d/1f0a6otolZJzZQtXaNxmw3HNUPa8B_jBw4tATTYmdWcc)
