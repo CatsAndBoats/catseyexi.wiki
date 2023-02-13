@@ -44,10 +44,12 @@
 * [Earning Mercenary Badges](https://github.com/CatsEyeXI/catseyexi/wiki/Improvised-Mercenary-Ranking)
 
 #### NPC's
-* [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
 * [Crystal Crunch (Crystal Exchanger)](https://github.com/CatsEyeXI/catseyexi/wiki/Crystal-Crunch-(Crystal-Exchanger))
-* [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
+* [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
+* [Garbagio](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)
 * [Gobbie Mystery Box Merit Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Gobbie-Mystery-Box-Merit-Point-Exchange)
+* [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
+
 
 #### Crafting Incentives
 * [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
