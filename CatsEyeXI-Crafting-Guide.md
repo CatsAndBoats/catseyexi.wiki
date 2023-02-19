@@ -1,4 +1,4 @@
-Welcome to the CatsEyeXI crafting guide! This will guide will review some basics and provide an optimal skill up path for each craft.
+Welcome to the CatsEyeXI crafting guide! This guide will review some basics and provide an optimal skill up path for each craft.
 
 ### General Information
 
