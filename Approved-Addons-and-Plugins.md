@@ -9,7 +9,7 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 
 ---  
 ### <ins>Ashita</ins>
-| **Addons**    |          | **Plug-ins**|
+| **Addons**    |          | **Plugins**|
 | ------------- |----------|------------|
 | autojoin      |          |ashitacast     |
 | blumon        |          |dashcam        |
@@ -49,7 +49,7 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 | xipivot       |         
  
 ### <ins>Windower</ins>  
- |  **Addons**  |          | **Plug-ins**|
+ |  **Addons**  |          | **Plugins**|
 | ------------- |----------|------------| 
 |autjoin        |          |autoexec    |
 |azuresets      |          |binder      |
