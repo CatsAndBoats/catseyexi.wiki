@@ -33,7 +33,7 @@
 * [Augmenting Sky Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Augmenting-Gear)
 * [AF+1/Limbus Augments](https://docs.google.com/spreadsheets/d/1bkNMuarLMBWlJriiovrzL_2lkXA-cqKweRGMZpFn2cQ)
 * [Moblin Maze Mongers](https://github.com/CatsEyeXI/catseyexi/wiki/Moblin-Maze-Mongers-Custom-Drops)
-* [Custom Loot Drops](https://github.com/CatsEyeXI/catseyexi/wiki/Custom-Loot-Drops)
+* [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops)
 * [ZNM](https://github.com/CatsEyeXI/catseyexi/wiki/Zeni-Notorious-Monsters)
 * [Custom HNM System](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-HNM-System)
 
