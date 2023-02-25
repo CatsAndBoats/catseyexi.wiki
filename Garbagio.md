@@ -4,7 +4,7 @@
 
 Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC cursed armor will return 3 to 12 tatters that correspond to the cursed armor traded. Use this if you are trying for a rare high quality synthesis and have an inventory full of normal quality items.  
 
-**WARNING**  
+:warning:**WARNING**:warning:  
 
 Items traded to Garbagio are destroyed and non returnable.  
 
