@@ -50,7 +50,7 @@
 * [Garbagio](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)
 * [Gobbie Mystery Box Merit Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Gobbie-Mystery-Box-Merit-Point-Exchange)
 * [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
-
+* [Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto)
 
 #### Crafting Incentives
 * [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
