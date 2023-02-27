@@ -57,11 +57,11 @@
 * [Crafting Rewards (Additional Trust Slots and Free Relic Weapon)](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Rewards-(Additional-Trust-Slots-&-Free-Relic-Weapon))
 
 #### Systems
-* [Trust Magic](https://github.com/CatsEyeXI/catseyexi/wiki/Trust-Magic)
-* [Extra Trust slots](https://github.com/CatsEyeXI/catseyexi/wiki/Extra-Trust-slots)
 * [Auction House Bot and How it Works](https://github.com/CatsEyeXI/catseyexi/wiki/Auction-House-Bot-(being-phased-out))
-* [Custom commands](https://github.com/CatsEyeXI/catseyexi/wiki/Custom-Commands)
+* [Custom Commands](https://github.com/CatsEyeXI/catseyexi/wiki/Custom-Commands)
+* [Extra Trust slots](https://github.com/CatsEyeXI/catseyexi/wiki/Extra-Trust-slots)
 * [Login Campaigns](https://github.com/CatsEyeXI/catseyexi/wiki/Login-Campaigns)
+* [Trust Magic](https://github.com/CatsEyeXI/catseyexi/wiki/Trust-Magic)
 
 ***
 ### Frequently Asked Questions
