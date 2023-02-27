@@ -13,12 +13,24 @@
 ***
 
 ### Custom Content
-#### Jobs
-* [Geomancer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
-* [Geomancer Magic Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Magic-Shop)
-* [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
-* [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
-* [Unlocking GEO and RUN](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
+#### Crafting Incentives
+* [Crafting Rewards (Additional Trust Slots and Free Relic Weapon)](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Rewards-(Additional-Trust-Slots-&-Free-Relic-Weapon))
+* [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
+
+#### Custom NPC's
+* [Crystal Crunch (Crystal Exchanger)](https://github.com/CatsEyeXI/catseyexi/wiki/Crystal-Crunch-(Crystal-Exchanger))
+* [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
+* [Garbagio](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)
+* [Gobbie Mystery Box Merit Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Gobbie-Mystery-Box-Merit-Point-Exchange)
+* [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
+* [Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto)
+
+#### Custom Quests
+* [Breaking Through | Aeonic Weaponskill Unlock](https://github.com/CatsEyeXI/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock)
+* [Daily Quest System](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)
+* [Earning Mercenary Badges](https://github.com/CatsEyeXI/catseyexi/wiki/Improvised-Mercenary-Ranking)
+* [Unlocking a Myth | Mythic Weapon Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-a-Myth-(Custom-Mythic-Quest))
+* [Unlocking Mythic weaponskills](https://github.com/CatsEyeXI/catseyexi/wiki/Mythic-Weaponskills)
 
 #### Endgame (Activities, Drops and Gear)
 * [AF+1/Limbus Augments](https://docs.google.com/spreadsheets/d/1bkNMuarLMBWlJriiovrzL_2lkXA-cqKweRGMZpFn2cQ)
@@ -37,24 +49,12 @@
 * [Weekly HNM Hunt System](https://github.com/CatsEyeXI/catseyexi/wiki/Weekly-HNM-Hunt-System)
 * [ZNM](https://github.com/CatsEyeXI/catseyexi/wiki/Zeni-Notorious-Monsters)
 
-#### Custom Quests
-* [Breaking Through | Aeonic Weaponskill Unlock](https://github.com/CatsEyeXI/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock)
-* [Daily Quest System](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)
-* [Earning Mercenary Badges](https://github.com/CatsEyeXI/catseyexi/wiki/Improvised-Mercenary-Ranking)
-* [Unlocking a Myth | Mythic Weapon Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-a-Myth-(Custom-Mythic-Quest))
-* [Unlocking Mythic weaponskills](https://github.com/CatsEyeXI/catseyexi/wiki/Mythic-Weaponskills)
-
-#### NPC's
-* [Crystal Crunch (Crystal Exchanger)](https://github.com/CatsEyeXI/catseyexi/wiki/Crystal-Crunch-(Crystal-Exchanger))
-* [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
-* [Garbagio](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)
-* [Gobbie Mystery Box Merit Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Gobbie-Mystery-Box-Merit-Point-Exchange)
-* [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
-* [Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto)
-
-#### Crafting Incentives
-* [Crafting Rewards (Additional Trust Slots and Free Relic Weapon)](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Rewards-(Additional-Trust-Slots-&-Free-Relic-Weapon))
-* [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
+#### Jobs
+* [Geomancer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
+* [Geomancer Magic Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Magic-Shop)
+* [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
+* [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
+* [Unlocking GEO and RUN](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
 
 #### Systems
 * [Auction House Bot and How it Works](https://github.com/CatsEyeXI/catseyexi/wiki/Auction-House-Bot-(being-phased-out))
