@@ -14,11 +14,11 @@
 
 ### Custom Content
 #### Jobs
-* [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
-* [Unlocking GEO and RUN jobs](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
 * [Geomancer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
 * [Geomancer Magic Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Magic-Shop)
+* [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
 * [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
+* [Unlocking GEO and RUN](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
 
 #### Endgame (Activities, Drops and Gear)
 * [AF+1/Limbus Augments](https://docs.google.com/spreadsheets/d/1bkNMuarLMBWlJriiovrzL_2lkXA-cqKweRGMZpFn2cQ)
