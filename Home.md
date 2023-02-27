@@ -38,11 +38,11 @@
 * [ZNM](https://github.com/CatsEyeXI/catseyexi/wiki/Zeni-Notorious-Monsters)
 
 #### Custom Quests
+* [Breaking Through | Aeonic Weaponskill Unlock](https://github.com/CatsEyeXI/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock)
 * [Daily Quest System](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)
+* [Earning Mercenary Badges](https://github.com/CatsEyeXI/catseyexi/wiki/Improvised-Mercenary-Ranking)
 * [Unlocking a Myth | Mythic Weapon Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-a-Myth-(Custom-Mythic-Quest))
 * [Unlocking Mythic weaponskills](https://github.com/CatsEyeXI/catseyexi/wiki/Mythic-Weaponskills)
-* [Breaking Through | Aeonic Weaponskill Unlock](https://github.com/CatsEyeXI/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock)
-* [Earning Mercenary Badges](https://github.com/CatsEyeXI/catseyexi/wiki/Improvised-Mercenary-Ranking)
 
 #### NPC's
 * [Crystal Crunch (Crystal Exchanger)](https://github.com/CatsEyeXI/catseyexi/wiki/Crystal-Crunch-(Crystal-Exchanger))
@@ -53,8 +53,8 @@
 * [Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto)
 
 #### Crafting Incentives
-* [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
 * [Crafting Rewards (Additional Trust Slots and Free Relic Weapon)](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Rewards-(Additional-Trust-Slots-&-Free-Relic-Weapon))
+* [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
 
 #### Systems
 * [Auction House Bot and How it Works](https://github.com/CatsEyeXI/catseyexi/wiki/Auction-House-Bot-(being-phased-out))
@@ -66,6 +66,6 @@
 ***
 ### Frequently Asked Questions
 * [Does 'x' BCNM Work?](https://docs.google.com/spreadsheets/d/1Liwc07jpFnSjLlF78Q2ey42DajsKwFRA)
-* [Which NM's have Time of Death Persistence](https://github.com/CatsEyeXI/catseyexi/wiki/NM-Time-of-Death-Persistence)
-* [My Guild Point Items are Not Being Accepted](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Guild-NPC-won't-Accept-my-Guild-Point-Items)
 * [Information Regarding Account Creation and Restrictions](https://github.com/CatsEyeXI/catseyexi/wiki/Information-Regarding-Account-Rules-and-Limitations)
+* [My Guild Point Items are Not Being Accepted](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Guild-NPC-won't-Accept-my-Guild-Point-Items)
+* [Which NM's have Time of Death Persistence](https://github.com/CatsEyeXI/catseyexi/wiki/NM-Time-of-Death-Persistence)
