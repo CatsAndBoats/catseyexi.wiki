@@ -24,6 +24,7 @@
 * [Gobbie Mystery Box Merit Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Gobbie-Mystery-Box-Merit-Point-Exchange)
 * [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
 * [Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto)
+* [Organ-Harvester](https://github.com/CatsAndBoats/catseyexi/wiki/Organ-Harvester)
 
 #### Custom Quests
 * [Breaking Through | Aeonic Weaponskill Unlock](https://github.com/CatsEyeXI/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock)
