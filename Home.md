@@ -22,9 +22,10 @@
 * [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
 * [Garbagio](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)
 * [Gobbie Mystery Box Merit Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Gobbie-Mystery-Box-Merit-Point-Exchange)
-* [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
 * [Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto)
 * [Organ-Harvester](https://github.com/CatsAndBoats/catseyexi/wiki/Organ-Harvester)
+* [Sylvie's Geomancer Magic Shop](https://github.com/CatsAndBoats/catseyexi/wiki/Sylvie's-Geomancer-Magic-Shop)
+* [Teodor's Chair Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Teodor's-Chair-Shop)
 
 #### Custom Quests
 * [Breaking Through | Aeonic Weaponskill Unlock](https://github.com/CatsEyeXI/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock)
@@ -53,7 +54,6 @@
 
 #### Jobs
 * [Geomancer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
-* [Geomancer Magic Shop](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Magic-Shop)
 * [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
 * [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
 * [Unlocking GEO and RUN](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
