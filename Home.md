@@ -19,6 +19,7 @@
 
 #### Custom NPC's
 * [Crystal Crunch (Crystal Exchanger)](https://github.com/CatsEyeXI/catseyexi/wiki/Crystal-Crunch-(Crystal-Exchanger))
+* [Cumetouflaix's ABC Item Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Cumetouflaix's-ABC-Item-Exchange)
 * [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
 * [Garbagio](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)
 * [Gobbie Mystery Box Merit Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Gobbie-Mystery-Box-Merit-Point-Exchange)
@@ -36,7 +37,6 @@
 
 #### Endgame (Activities, Drops and Gear)
 * [AF+1/Limbus Augments](https://docs.google.com/spreadsheets/d/1bkNMuarLMBWlJriiovrzL_2lkXA-cqKweRGMZpFn2cQ)
-* [Ancient Beastcoin Item Exchange](https://github.com/CatsEyeXI/catseyexi/wiki/Ancient-Beastcoin-Exchange-Items)
 * [Assault Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Assault-Gear)
 * [Augmenting Sky Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Augmenting-Gear)
 * [Custom HNM System](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-HNM-System)
