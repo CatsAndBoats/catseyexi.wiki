@@ -232,6 +232,7 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 |   10500    | Beastly Earring           |`Pentacide Perpetrator`    |
 |   10500    | Bushinomimi               |`Pentacide Perpetrator`    |
 |   10500    | Suppanomimi               |`Pentacide Perpetrator`    |
+|   12500    | Sprout Beret              |                           |
 |   15000    | Novennial Coat            |                           |
 |   15000    | Novennial Hose            |                           |
 |   15000    | Novennial Dress           |                           |
