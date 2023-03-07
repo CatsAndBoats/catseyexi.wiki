@@ -51,17 +51,17 @@ You can view your daily quest progress for Murdoc with the custom player command
 #### Obsidian Fragments
 Obsidian Fragments are awarded to the player upon completion of a daily quest. These can be exchanged with Gronk in Lower Jeuno (H-8). To obtain endgame reward items you must have cleared that content before and obtained the title granted. 
 
-|  **REWARD**  | **TITLE**       |  
+|  **REWARD**  | **REQUIREMENT**       |  
 | :-------------: |:-------------:| 	
-|  Apoc Nigh earrings| `Breaker of the Chains`|
-|	COP rings     | `Averter of the Apocalypse`          |
-| Divine Might earrings| `Pentacide Perpetrator`|
+|  Apoc Nigh earrings| `Jeuno: Apocalypse Nigh - Completed`|
+|	COP rings     | `CoP: Dawn - Completed`          |
+| Divine Might earrings| `RoZ: The Celestial Nexus - Completed`|
 
 </details>
 <details><summary> Reward Table, click to open </summary>             
 
 
-|  **OBSIDIAN FRAGMENTS**  | **REWARD**       |    **TITLE REQUIRED**         |
+|  **OBSIDIAN FRAGMENTS**  | **REWARD**       |    **REQUIREMENT**         |
 |:-------------: |:-------------:| 	:-------------:|
 |	700      | Vile Elixir               |                           |
 |   800      | Battledore                |                           |
@@ -220,18 +220,18 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 |   10500    | Sweet Tea                 |                           |
 |   10500    | Savory Shank              |                           |
 |   10500    | Red Pondweed              |                           |
-|   10500    | Raja's Ring               |`Averter of the Apocalypse`|
-|   10500    | Tamas Ring                |`Averter of the Apocalypse`|
-|   10500    | Sattva Ring               |`Averter of the Apocalypse`|
-|   10500    | Static Earring            |`Breaker of the Chains`    |
-|   10500    | Magnetic Earring          |`Breaker of the Chains`    |
-|   10500    | Hollow Earring            |`Breaker of the Chains`    |
-|   10500    | Ethereal Earring          |`Breaker of the Chains`    |
-|   10500    | Knight's Earring          |`Pentacide Perpetrator`    |
-|   10500    | Abyssal Earring           |`Pentacide Perpetrator`    |
-|   10500    | Beastly Earring           |`Pentacide Perpetrator`    |
-|   10500    | Bushinomimi               |`Pentacide Perpetrator`    |
-|   10500    | Suppanomimi               |`Pentacide Perpetrator`    |
+|   10500    | Raja's Ring               |`CoP: Dawn`                |
+|   10500    | Tamas Ring                |`CoP: Dawn`                |
+|   10500    | Sattva Ring               |`CoP: Dawn`                |
+|   10500    | Static Earring            |`Jeuno: Apocalypse Nigh`   |
+|   10500    | Magnetic Earring          |`Jeuno: Apocalypse Nigh`   |
+|   10500    | Hollow Earring            |`Jeuno: Apocalypse Nigh`   |
+|   10500    | Ethereal Earring          |`Jeuno: Apocalypse Nigh`   |
+|   10500    | Knight's Earring          |`RoZ: The Celestial Nexus` |
+|   10500    | Abyssal Earring           |`RoZ: The Celestial Nexus` |
+|   10500    | Beastly Earring           |`RoZ: The Celestial Nexus` |
+|   10500    | Bushinomimi               |`RoZ: The Celestial Nexus` |
+|   10500    | Suppanomimi               |`RoZ: The Celestial Nexus` |
 |   12500    | Sprout Beret              |                           |
 |   15000    | Novennial Coat            |                           |
 |   15000    | Novennial Hose            |                           |
@@ -246,7 +246,6 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 |   15000    | Spectral Chair Companion  |                           |
 |   15000    | Levitus Key               |                           |
 |   15000    | Golden Bomb Companion     |                           |
-|   15000    | Iron Giant Companion      |                           |
 |   30000    | Tidal Talisman            |                           |
 |   30000    | Byakko Companion          |                           |
 |   50000    | Ixion Companion           |                           |
