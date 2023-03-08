@@ -12,7 +12,10 @@
 
 ***
 
-### Custom Content
+### Custom Content  
+#### Augment Systems
+* [Augmenting Sky Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Augmenting-Gear)
+* [Vision | Artifact Armor Plus One Augments](https://github.com/CatsAndBoats/catseyexi/wiki/Vision-%7C-Artifact-Armor-Plus-One-Augments)
 #### Crafting Incentives
 * [Crafting Rewards (Additional Trust Slots and Free Relic Weapon)](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Rewards-(Additional-Trust-Slots-&-Free-Relic-Weapon))
 * [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
@@ -38,7 +41,6 @@
 #### Endgame (Activities, Drops and Gear)
 * [AF+1/Limbus Augments](https://docs.google.com/spreadsheets/d/1bkNMuarLMBWlJriiovrzL_2lkXA-cqKweRGMZpFn2cQ)
 * [Assault Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Assault-Gear)
-* [Augmenting Sky Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Augmenting-Gear)
 * [Custom HNM System](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-HNM-System)
 * [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops)
 * [Custom Weapon Skill Changes](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-weapon-skill-changes)
