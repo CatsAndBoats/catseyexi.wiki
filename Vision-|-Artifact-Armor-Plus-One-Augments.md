@@ -111,7 +111,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Geomancer<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
+|<b>Artifact Armor<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Geomancy Galero](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-galero) |Refresh |+ 1|Conserve MP |+ 3 ~ 5 |
@@ -188,7 +188,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Rune Fencer<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
+|<b>Artifact Armor<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Runeist Bandeau](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bandeau) |Enmity  |+ 3 ~ 5 |Regen |+ 1 ~ 2 |
