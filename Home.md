@@ -39,7 +39,6 @@
 * [Unlocking Mythic weaponskills](https://github.com/CatsEyeXI/catseyexi/wiki/Mythic-Weaponskills)
 
 #### Endgame (Activities, Drops and Gear)
-* [AF+1/Limbus Augments](https://docs.google.com/spreadsheets/d/1bkNMuarLMBWlJriiovrzL_2lkXA-cqKweRGMZpFn2cQ)
 * [Assault Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Assault-Gear)
 * [Custom HNM System](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-HNM-System)
 * [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops)
