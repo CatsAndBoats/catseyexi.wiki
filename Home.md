@@ -58,7 +58,8 @@
 
 #### Jobs
 * [Bagua Attire Set](https://github.com/CatsAndBoats/catseyexi/wiki/Bagua-Attire-Set)
-* [Geomancer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
+* [Futhark Armor Set](https://github.com/CatsAndBoats/catseyexi/wiki/Futhark-Armor-Set)
+* [Geomancer Artifact Attire Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
 * [Geomancer Attire Set](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set)
 * [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
 * [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
