@@ -57,12 +57,13 @@
 * [ZNM](https://github.com/CatsEyeXI/catseyexi/wiki/Zeni-Notorious-Monsters)
 
 #### Jobs
+* [Bagua Attire Set](https://github.com/CatsAndBoats/catseyexi/wiki/Bagua-Attire-Set)
 * [Geomancer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
 * [Geomancer Attire Set](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set)
 * [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
 * [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
 * [Runeist Armor Set](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set)
-* [Unlocking GEO and RUN](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
+* [Unlocking <b>GEO<b/> and <b>RUN<b/>](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
 
 #### Systems
 * [Auction House Bot and How it Works](https://github.com/CatsEyeXI/catseyexi/wiki/Auction-House-Bot-(being-phased-out))
