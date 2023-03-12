@@ -42,7 +42,7 @@
 
 #### Endgame (Activities, Drops and Gear)
 * [Assault Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Assault-Gear)
-* [Custom Changes to Equipment and Weapons](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Changes-to-Equipment-and-Weapons)
+* [Custom Changes to Equipment | Spells | Weapons](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Changes-to-Equipment-%7C-Spells-%7C-Weapons)
 * [Custom HNM System](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-HNM-System)
 * [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops)
 * [Custom Weapon Skill Changes](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-weapon-skill-changes)
