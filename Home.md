@@ -5,7 +5,7 @@
 * [Approved Addons and Plugins](https://github.com/CatsAndBoats/catseyexi/wiki/Approved-Addons-and-Plugins)
 * [CatsEyeXI Crafting Guide](https://github.com/CatsAndBoats/catseyexi/wiki/CatsEyeXI-Crafting-Guide)
 * [Client Installation](https://github.com/CatsAndBoats/catseyexi/wiki/Client-Installation-&-Updates)
-* [Destrier Beret / Chocobo Shirt](https://github.com/CatsEyeXI/catseyexi/wiki/Destrier-Beret---Chocobo-Shirt)
+* [Chocobo Shirt | Destrier Beret](https://github.com/CatsAndBoats/catseyexi/wiki/Chocobo-Shirt-%7C-Destrier-Beret)
 * [Legacy Ashita & Windower Setup](https://github.com/CatsAndBoats/catseyexi/wiki/Legacy-Ashita-v3-&-Windower-Setup-(Replaced-by-new-Launcher))
 * [New Player Guide by Fallen](  https://docs.google.com/document/d/1lfXx73lj5dVxcpvq0_RJWLVTACJhVbjqyPHowtVIYlM/edit#)
 * [Server Information](https://github.com/CatsEyeXI/catseyexi/wiki/Server-Information)
