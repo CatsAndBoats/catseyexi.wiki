@@ -59,10 +59,11 @@
 
 #### Jobs
 * [Bagua Attire Set](https://github.com/CatsAndBoats/catseyexi/wiki/Bagua-Attire-Set)
+* [Corsair AF3 | Against All Odds](https://github.com/CatsAndBoats/catseyexi/wiki/Mnejing's-Puppetmaster-Shop#corsair-af3--against-all-odds)
 * [Futhark Armor Set](https://github.com/CatsAndBoats/catseyexi/wiki/Futhark-Armor-Set)
 * [Geomancer Artifact Attire Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
 * [Geomancer Attire Set](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set)
-* [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
+* [Puppetmaster Artifact Attire](https://github.com/CatsAndBoats/catseyexi/wiki/Mnejing's-Puppetmaster-Shop#puppetmaster-artifact-attire)
 * [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
 * [Runeist Armor Set](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set)
 * [Unlocking <b>GEO<b/> and <b>RUN<b/>](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
