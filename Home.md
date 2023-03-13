@@ -28,6 +28,7 @@
 * [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
 * [Garbagio](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)
 * [Gobbie Mystery Box Merit Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Gobbie-Mystery-Box-Merit-Point-Exchange)
+* [Mnejing's Puppetmaster Shop](https://github.com/CatsAndBoats/catseyexi/wiki/Mnejing's-Puppetmaster-Shop)
 * [Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto)
 * [Organ-Harvester](https://github.com/CatsAndBoats/catseyexi/wiki/Organ-Harvester)
 * [Sylvie's Geomancer Magic Shop](https://github.com/CatsAndBoats/catseyexi/wiki/Sylvie's-Geomancer-Magic-Shop)
