@@ -34,16 +34,16 @@ After the **4** seconds have passed, a randomly generated _winner_ will be chose
 If any player is not part of the winning player's party or alliance,
 they, as well as their pets and/or trusts, will be forcibly disengaged from the mob.
 
-A system message will be sent out to every player that had a _claim_ to the mob.
-This message will include whether or not you, or your party/alliance, won the _claim_ to the mob.
+A system message will be sent out to every player that had a claim to the mob.
+This message will include whether or not you, or your party/alliance, won the claim to the mob.
 
 At this time, the mob will shed all of it's _Claim Shield_ buffs,
 any enfeebles will be removed and it will be healed back to full HP.
 It will then engage the winning player and imbue **1000** enmity onto the winning player
-to ensure they do not immediately lose _claim_ due to any technicality.
+to ensure they do not immediately lose claim due to any technicality.
 
 **Disclaimer:** Any time your name appears on a _Claim Shield_ list, it will be logged.
-That log will include whether or not you, or your party/alliance, won the _claim_ to the mob.
+That log will include whether or not you, or your party/alliance, won the claim to the mob.
 
 ***
 
