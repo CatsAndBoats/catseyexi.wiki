@@ -21,7 +21,7 @@ For **4** seconds after the mob is spawned by the server, it will be:
 During this time, players have to place their _claim_ on the mob.
 You may do this by any means of enmity gain.
 Examples of which include, but are not limited to:
-* Engaging/attacking the mob
+* Attacking the mob
 * Having your pet or trust attack the mob
 * Using an ability on the mob
 * Casting a spell on the mob
