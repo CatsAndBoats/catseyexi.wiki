@@ -1,5 +1,3 @@
-# Claim Shield
-
 CatsEyeXI is outfitted with a Claim Shield that protects
 players from unfair advantages in claiming certain mobs.
 
