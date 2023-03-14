@@ -1,4 +1,4 @@
-CatsEyeXI is outfitted with a Claim Shield that protects
+CatsEyeXI is outfitted with a _Claim Shield_ that protects
 players from unfair advantages in claiming certain mobs.
 
 These advantages can include but are not limited to:
