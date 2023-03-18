@@ -57,18 +57,18 @@ Click below to view our changes.
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
 | [**Amphisbaena**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
-| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
+| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 24%|
 | | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
 | | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
 | | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
-| [**Bahamut**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | Cipher of Moggles Alter Ego (Matsui-P) | 10%|
+| [**Bahamut**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | Cipher of Lhu's alter ego (Matsui-P) | 24%|
 | | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
 | | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
 | | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
 | [**Battosai**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
-| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
+| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 24%|
 | | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
 | | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
 | | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
@@ -78,7 +78,7 @@ Click below to view our changes.
 | | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
 | [**Tortuga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
-| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
+| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 24%|
 | | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
 | | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
 | | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
