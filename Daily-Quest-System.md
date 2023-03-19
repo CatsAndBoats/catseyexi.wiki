@@ -72,7 +72,33 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 |   800      | Pitchfork                 |                           |
 |   800      | Shinai                    |                           |
 |   800      | Trick Staff               |                           |
+|   800      | Hoe                       |                           |
+| 800        | Purple Spriggan Club      |                           |
+| 800        | Red Spriggan Club         |                           |
+| 800        | Green Spriggan Club       |                           |
 |   900      | Vile Elixir +1            |                           |
+| 900 | Eyepatch| |
+| 900 | Spelunker's Helm| |
+| 900 | Sandogasa| |
+| 900 | Corolla| |
+| 900 | Celeste Cap| |
+| 900 | Straw Hat (Male)| |
+| 900 | Straw Hat (Female)| |
+| 900 | Slime Cap| |
+| 900 | Metal Slime Cap| |
+| 900 | Purple Spriggan Coat| |
+| 900 | Red Spriggan Coat| |
+| 900 | Green Spriggan Coat| |
+| 900 | Overalls (Male)| |
+| 900 | Overalls (Female)| |
+| 900 | Slime Shield| |
+| 900 | Metal Slime Shield| |
+| 1000 | Ark Tachi| |
+| 1000 | Ark Tabar| |
+| 1000 | Ark Scythe| |
+| 1000 | Ark Saber| |
+| 1000 | Ark Sword| |
+| 1000 | Ark Shield| |
 |   1500     | Cloudy Orb                |                           |
 |   1500     | Hi-Elixir                 |                           |
 |   1500     | Burning Hakutaku Eye      |                           |
@@ -100,6 +126,12 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 |   2000     | Iron Ram Dastanas         |                           |
 |   2000     | Iron Ram Hose             |                           |
 |   2000     | Iron Ram Greaves          |                           |
+| 2500 | Decennial Coat| |
+| 2500 | Decennial Dress| |
+| 2500 | Decennial Crown| |
+| 2500 | Decennial Tiara| |
+| 2500 | Decennial Tights| |
+| 2500 | Decennial Hose| |
 |   3000     | Novennial Ring            |                           |
 |   3000     | Sky Orb                   |                           |
 |   3000     | Dinner Hose               |                           |
@@ -187,6 +219,8 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 |   5000     | Dhalmel Companion         |                           |
 |   5000     | Doll Companion            |                           |
 |   5000     | Buffalo Companion         |                           |
+| 5000 | Sakura Trust | |
+| 5000 | Moogle Trust | |
 |   6000     | Allied ring               |                           |
 |   6000     | Moon Orb                  |                           |
 |   6000     | Eerie Cloak               |                           |
@@ -246,6 +280,7 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 |   15000    | Spectral Chair Companion  |                           |
 |   15000    | Levitus Key               |                           |
 |   15000    | Golden Bomb Companion     |                           |
+| 20000 | Cornelia Trust | |
 |   30000    | Tidal Talisman            |                           |
 |   30000    | Byakko Companion          |                           |
 |   50000    | Ixion Companion           |                           |
