@@ -60,6 +60,7 @@
 
 #### Jobs
 * [Bagua Attire Set](https://github.com/CatsAndBoats/catseyexi/wiki/Bagua-Attire-Set)
+* [Beastmaster Jug Pets](https://github.com/CatsAndBoats/catseyexi/wiki/Beastmaster-Jug-Pets)
 * [Corsair AF3 | Against All Odds](https://github.com/CatsAndBoats/catseyexi/wiki/Mnejing's-Puppetmaster-Shop#corsair-af3--against-all-odds)
 * [Futhark Armor Set](https://github.com/CatsAndBoats/catseyexi/wiki/Futhark-Armor-Set)
 * [Geomancer Artifact Attire Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Geomancer-Artifact-Armor-Quest)
