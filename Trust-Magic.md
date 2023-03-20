@@ -47,7 +47,10 @@ Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) 
 ## Special
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
+| [Cornelia](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Cornelia) | [GEO](https://www.bg-wiki.com/ffxi/Geomancer)  | [Daily Quest Rewards](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System) | :white_check_mark:|  Uses GEO-Haste  |
 |[Kupofried](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Kupofried)| [GEO](https://www.bg-wiki.com/ffxi/Geomancer) | [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)  | :white_check_mark:|Uses corsairs roll    |
+| [Moogle](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Moogle) | [GEO](https://www.bg-wiki.com/ffxi/Geomancer)  | [Daily Quest Rewards](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System) | :x:|    |
+| [Sakura](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Sakura) | [GEO](https://www.bg-wiki.com/ffxi/Geomancer)  | [Daily Quest Rewards](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System) | :x:|    |
 
 ## Support
 | Trust | Job | How to obtain| Customized| Additional Information |
