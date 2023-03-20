@@ -25,7 +25,8 @@ If player is BST30 sub job and has CHR +8 (again, **NOT** including base stats),
 &emsp;Total Ready damage increase: (30 / 37) + (12 / 43) = 0.81 + 0.28 = **1.09x** damage increase<br><br>
 _**Disclaimers:**_ You will never suffer a damage loss, it will only be subject to an **increase** in damage.<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;Additionally, any buffs received from gear will still be accounted for, this is just a **bonus** on top.<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;We recommend you have a <wait 2> after the Ready ability in order for it to accurately read your CHR stat in case of latency issues.
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;We recommend you have a <wait 2> after the Ready ability in order for it to accurately<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;read your CHR stat in case of latency issues.
 ***
 ### Stats:
 **ALL** jug pets have had their DEF increased by a flat 10%<br><br>
