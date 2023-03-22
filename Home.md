@@ -71,7 +71,7 @@
 * [Unlocking <b>GEO<b/> and <b>RUN<b/>](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
 
 #### Systems
-* [Auction House Bot and How it Works](https://github.com/CatsEyeXI/catseyexi/wiki/Auction-House-Bot-(being-phased-out))
+* [Auction House Bot and How it Works](https://github.com/CatsAndBoats/catseyexi/wiki/Auction-House-Bot-(will-be-phased-out-TBA))
 * [Custom Commands](https://github.com/CatsEyeXI/catseyexi/wiki/Custom-Commands)
 * [Extra Trust slots](https://github.com/CatsEyeXI/catseyexi/wiki/Extra-Trust-slots)
 * [Login Campaigns](https://github.com/CatsEyeXI/catseyexi/wiki/Login-Campaigns)
