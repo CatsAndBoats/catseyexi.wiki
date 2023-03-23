@@ -243,8 +243,8 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 |89         |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Orichalcum_Ingot)         |Orichalcum ores can be obtained with chocobo digging in Bhaflau Thickets and Rolanberry Fields. They are also added as a custom drop to mining in Halvung and Ifrit's Cauldron.
 |92	    |[Muscle Belt](https://www.bg-wiki.com/ffxi/Muscle_Belt)              |                         |
 |95	    |[Ruby Ring](https://www.bg-wiki.com/ffxi/Ruby_Ring)                |                         |
-|97         |[Koenig Shield](https://www.bg-wiki.com/ffxi/Koenig_Shield)|Buy General's shield with sparks. This has a lvl 58 smithing subcraft.|
-|104        |[Silver Cassandra](https://www.bg-wiki.com/ffxi/Silver_Cassandra)|Buy darksteel hexagun with sparks. This has a lvl 39 leather subcraft.|
+|97         |[Koenig Shield](https://www.bg-wiki.com/ffxi/Koenig_Shield)|Buy General's shield from sparks shop. This has a lvl 58 smithing subcraft.|
+|104        |[Silver Cassandra](https://www.bg-wiki.com/ffxi/Silver_Cassandra)|Buy darksteel hexagun from sparks shop. This has a lvl 39 leather subcraft.|
 </details>
 <details><summary>Leathercraft</summary>
 
