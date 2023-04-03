@@ -148,8 +148,6 @@ Augment item pool:☑️
 
 Random Augment:☑️
 
-> Item:
-
 |<b>Augment Rewards<b/>|<b>Base Power<b/>|<b>HQ Bonus<b/>|<b>Total Power<b/> 
 | :-------------:|:-------------:|:-------------:|:-------------:|
 | | | |
@@ -166,8 +164,6 @@ Guaranteed Augment:☑️
 Augment item pool:☑️
 
 Random Augment:❌
-
-> Item:
 
 |<b>Augment Rewards<b/>|<b>Base Power<b/>|<b>HQ Bonus<b/>|<b>Total Power<b/> 
 | :-------------:|:-------------:|:-------------:|:-------------:|
@@ -186,8 +182,6 @@ Augment item pool:❌
 
 Random Augment:☑️
 
-> Item:
-
 |<b>Augment Rewards<b/>|<b>Base Power<b/>|<b>HQ Bonus<b/>|<b>Total Power<b/> 
 | :-------------:|:-------------:|:-------------:|:-------------:|
 | | | |
@@ -204,8 +198,6 @@ Guaranteed Augment:❌
 Augment item pool:❌
 
 Random Augment:☑️
-
-> Item:
 
 |<b>Augment Rewards<b/>|<b>Base Power<b/>|<b>HQ Bonus<b/>|<b>Total Power<b/> 
 | :-------------:|:-------------:|:-------------:|:-------------:|
