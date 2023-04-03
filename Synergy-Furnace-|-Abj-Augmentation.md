@@ -222,11 +222,11 @@ All Augmented items only select from 4 Augments randomly and 2 will be added to 
 | | | | |
 |[Genbu's Kabuto](https://www.bg-wiki.com/ffxi/Genbu%27s_Kabuto)|[Genbu Scrap](https://www.bg-wiki.com/ffxi/Genbu_Scrap)|Guaranteed: Haste +%<br />Phys. dmg. taken -%<br />Subtle Blow +<br />Spell interruption rate down -%<br />Evasion +|1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|5<br />5<br />5<br />5<br />5| 
 |||||
-|[Genbu's Shield](https://www.bg-wiki.com/ffxi/Genbu%27s_Shield)|[Genbu Scrap](https://www.bg-wiki.com/ffxi/Genbu_Scrap)|Guaranteed: Cure potency +%<br />Magic Accuracy +<br />Cure Spellcasting Time -%<br />MP +<br />HP +|1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />3 ~ 9<br />3 ~ 9<br />|5<br />5<br />5<br />15<br />15| 
+|[Genbu's Shield](https://www.bg-wiki.com/ffxi/Genbu%27s_Shield)|[Genbu Scrap](https://www.bg-wiki.com/ffxi/Genbu_Scrap)|Guaranteed: Cure potency +%<br />Magic Accuracy +<br />Cure Spellcasting Time -%<br />MP +<br />HP +|1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />3 ~ 9<br />3 ~ 9<br />|5<br />5<br />5<br />18<br />18| 
 |||||
 |[Suzaku's Sune-Ate](https://www.bg-wiki.com/ffxi/Suzaku%27s_Sune-Ate)|[Suzaku Scrap](https://www.bg-wiki.com/ffxi/Suzaku_Scrap)|Guaranteed: Haste +%<br />Fast Cast+%<br />Magic Defense Bonus +<br />Magic Evasion +<br />Pet: Magic Evasion +|1<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|3<br />5<br />5<br />5<br />5| 
 |||||
-|[Suzaku's Scythe](https://www.bg-wiki.com/ffxi/Suzaku%27s_Scythe)|[Suzaku Scrap](https://www.bg-wiki.com/ffxi/Suzaku_Scrap)|Guaranteed: Damage +<br />Haste +<br />STR +<br />INT +<br />MND +|1 ~ 16<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|15<br />5<br />5<br />5<br />5| 
+|[Suzaku's Scythe](https://www.bg-wiki.com/ffxi/Suzaku%27s_Scythe)|[Suzaku Scrap](https://www.bg-wiki.com/ffxi/Suzaku_Scrap)|Guaranteed: Damage +<br />Haste +<br />STR +<br />INT +<br />MND +|1 ~ 16<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|18<br />5<br />5<br />5<br />5| 
 |||||
 |[Byakko's Haidate](https://www.bg-wiki.com/ffxi/Byakko%27s_Haidate)|[Byakko Scrap](https://www.bg-wiki.com/ffxi/Byakko_Scrap)|Guaranteed: Store TP +<br />Critical Hit Damage +%<br />VIT +<br />AGL +<br />MND +|1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|5<br />5<br />5<br />5<br />5| 
 |||||
