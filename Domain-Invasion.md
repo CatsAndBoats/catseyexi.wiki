@@ -103,7 +103,8 @@ Belladonna family, can use the following abilities and spells:
 
 # **Gaining Credit**  
 To earn escha beads you must take offensive actions against the notorious monster. Your actions are counted and will determine your escha bead reward. Each action, including auto attacks, spells, and abilities, will give different amounts of points that factor into your escha bead reward. Pet and trust actions count towards the player character that summoned them.  
-The formula used to determine your final escha bead reward is `Beads rewarded = (base + random) * daily_quest_bonus * participation%`.  
+The formula used to determine your final escha bead reward is  
+`Beads rewarded = (base + random) * daily_quest_bonus * participation%`.  
 
 :warning:**WARNING**:warning:  
 Players can only store a maximum of 65,535 escha beads.
