@@ -230,11 +230,11 @@ All Augmented items only select from 4 Augments randomly and 2 will be added to 
 |||||
 |[Byakko's Haidate](https://www.bg-wiki.com/ffxi/Byakko%27s_Haidate)|[Byakko Scrap](https://www.bg-wiki.com/ffxi/Byakko_Scrap)|Guaranteed: Store TP +<br />Critical Hit Damage +%<br />VIT +<br />AGL +<br />MND +|1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|5<br />5<br />5<br />5<br />5| 
 |||||
-|[Byakko's Axe](https://www.bg-wiki.com/ffxi/Byakko%27s_Axe)|[Byakko Scrap](https://www.bg-wiki.com/ffxi/Byakko_Scrap)|Guaranteed: Damage +<br />Critical Hit Rate +%<br />VIT +<br />AGI +<br />Magic Attack Bonus +|1 ~ 16<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|15<br />5<br />5<br />5<br />5| 
+|[Byakko's Axe](https://www.bg-wiki.com/ffxi/Byakko%27s_Axe)|[Byakko Scrap](https://www.bg-wiki.com/ffxi/Byakko_Scrap)|Guaranteed: Damage +<br />Critical Hit Rate +%<br />VIT +<br />AGI +<br />Magic Attack Bonus +|1 ~ 16<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|18<br />5<br />5<br />5<br />5| 
 |||||
 |[Seiryu's Kote](https://www.bg-wiki.com/ffxi/Seiryu%27s_Kote)|[Seiryu Scrap](https://www.bg-wiki.com/ffxi/Seiryu_Scrap)|Guaranteed: Store TP +<br />Critical Hit Rate +%<br />Attack +<br />Accuracy +<br />Evasion +|1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|5<br />5<br />5<br />5<br />5| 
 |||||
-|[Seiryu's Sword](https://www.bg-wiki.com/ffxi/Seiryu%27s_Sword)|[Seiryu Scrap](https://www.bg-wiki.com/ffxi/Seiryu_Scrap)|Guaranteed: Damage +<br />Dual Wield +<br />AGI +<br />Accuracy +<br />Critical Hit Rate +%|1 ~ 16<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|15<br />5<br />5<br />5<br />5| 
+|[Seiryu's Sword](https://www.bg-wiki.com/ffxi/Seiryu%27s_Sword)|[Seiryu Scrap](https://www.bg-wiki.com/ffxi/Seiryu_Scrap)|Guaranteed: Damage +<br />Dual Wield +<br />AGI +<br />Accuracy +<br />Critical Hit Rate +%|1 ~ 16<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />1 ~ 3<br />|18<br />5<br />5<br />5<br />5| 
 |||||
 
 </details>
