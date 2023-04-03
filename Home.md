@@ -16,7 +16,7 @@
 
 ### Custom Content  
 #### Augment Systems
-* [Augmenting Sky Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Augmenting-Gear)
+* [Synergy Furnace | Abj Augmentation](https://github.com/CatsAndBoats/catseyexi/wiki/Synergy-Furnace-%7C-Abj-Augmentation)
 * [Vision | Artifact Armor Plus One Augments](https://github.com/CatsAndBoats/catseyexi/wiki/Vision-%7C-Artifact-Armor-Plus-One-Augments)
 #### Crafting Incentives
 * [Crafting Rewards (Additional Trust Slots and Free Relic Weapon)](https://github.com/CatsEyeXI/catseyexi/wiki/Crafting-Rewards-(Additional-Trust-Slots-&-Free-Relic-Weapon))
