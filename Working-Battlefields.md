@@ -94,6 +94,15 @@ Click below to view the data.
 |[Come Into My Parlor](https://www.bg-wiki.com/ffxi/Come_Into_My_Parlor)	|Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	|6|	:x:|
 |[E-vase-ive Action](https://www.bg-wiki.com/ffxi/E-vase-ive_Action)	    |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)|	6|		:x:|
 </details>
+<details><summary><b><u>Sacrificial Chamber<u/><b/></summary>
+
+|  **Battlefield**      | **Level Cap** | **Orb**   | **Players / Trust Cap**| **Working?**|
+| :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|[Amphibian Assault](https://www.bg-wiki.com/ffxi/Amphibian_Assault)	|60	        |[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	    |6	|:white_check_mark:    |
+|[Jungle Boogymen](https://www.bg-wiki.com/ffxi/Jungle_Boogymen)    |60	|[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|6	|	:white_check_mark: |
+|[Jungle Boogymen II](https://www.bg-wiki.com/ffxi/Jungle_Boogymen_II)|Uncapped	|[Macrocosmic Orb](https://www.bg-wiki.com/ffxi/Macrocosmic_Orb)	    |6	|	:x: |
+
+</details>
 <details><summary><b><u>Waughroon Shrine<u/><b/></summary>
 
 |  **Battlefield**      | **Level Cap** | **Orb**   | **Players / Trust Cap**| **Working?**|
