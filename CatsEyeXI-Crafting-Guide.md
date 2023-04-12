@@ -305,7 +305,7 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 |94	    |[Adaman Chain](https://www.bg-wiki.com/ffxi/Adaman_Chain)|                   |
 |98         |[Thokcha Ingot](https://www.bg-wiki.com/ffxi/Thokcha_Ingot)|Thokcha ore is a custom drop from sky nms.|
 |99	    |[Wootz Ingot](https://www.bg-wiki.com/ffxi/Wootz_Ingot)|                   |
-|104        |[Bahadur](https://www.bg-wiki.com/ffxi/Bahadur)|Check the auction house for jacaranda lumber or logs.|
+|104        |[Bahadur](https://www.bg-wiki.com/ffxi/Bahadur)|Check the auction house for jacaranda lumber or logs.<br/> Jacaranda logs come from [logging](https://www.bg-wiki.com/ffxi/Logging) in:<br/>[East Ronfaure (S)](https://www.bg-wiki.com/ffxi/East_Ronfaure_(S))<br/>[Jugner Forest (S)](https://www.bg-wiki.com/ffxi/Jugner_Forest_(S))|
 </details>
 <details><summary>Woodworking</summary>
 
@@ -333,7 +333,7 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 |94     |[Eight-Sided Pole](https://www.bg-wiki.com/ffxi/Eight-Sided_Pole)| |
 |97     |    [Kapor Lumber](https://www.bg-wiki.com/ffxi/Kapor_Lumber)          |                       |
 |100	|    [Vejovis Wand](https://www.bg-wiki.com/ffxi/Vejovis_Wand)          |                       |
-|105    |[Pristine Sap](https://www.bg-wiki.com/ffxi/Pristine_Sap)| Check the auction house for divine sap.|
+|103    |[Jacaranda Lumber](https://www.bg-wiki.com/ffxi/Jacaranda_Lumber)|Check the auction house for jacaranda logs.<br/> Jacaranda logs come from [logging](https://www.bg-wiki.com/ffxi/Logging) in:<br/>[East Ronfaure (S)](https://www.bg-wiki.com/ffxi/East_Ronfaure_(S))<br/>[Jugner Forest (S)](https://www.bg-wiki.com/ffxi/Jugner_Forest_(S))|
 
 </details>
 
