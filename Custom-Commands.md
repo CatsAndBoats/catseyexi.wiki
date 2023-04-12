@@ -14,12 +14,12 @@ The following are custom commands that are available on CatsEyeXI. Type the comm
 ### `!dawnunstuck`
 * Releases the player from the stuck event at CoP 8-4 Dawn.
 
-### `!hh` 
+<!---### `!hh` 
 * Lets the players exchange 5,000 tabs for very powerful buffs that last 2 hours.
 * Regain
 * Regen
 * Refresh
-* Haste
+* Haste--->
 
 ### `!mog` 
 * Allows access to the mog house menu anywhere in a city.
