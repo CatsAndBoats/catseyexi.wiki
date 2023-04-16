@@ -1,3 +1,6 @@
+---
+![Logo_1](https://user-images.githubusercontent.com/108164867/232333909-2937bea6-1898-43ef-a0e1-6867c6218c1b.png)
+
 This is the documentation for custom treasure drops on CatsEyeXI.  
 Click below to view our changes.  
 
@@ -5,6 +8,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ZONE** | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|<!--blank-->|
 |[Arrapago Apkallu](https://www.bg-wiki.com/ffxi/Arrapago_Apkallu)<br />[Emperor Apkallu](https://www.bg-wiki.com/ffxi/Emperor_Apkallu)<br />[Lamia Bellydancer](https://www.bg-wiki.com/ffxi/Lamia_Bellydancer)<br />[Lamia Deathdancer](https://www.bg-wiki.com/ffxi/Lamia_Deathdancer)<br />[Lamia Graverobber](https://www.bg-wiki.com/ffxi/Lamia_Graverobber)<br />[Lamia Idolater](https://www.bg-wiki.com/ffxi/Lamia_Idolater)<br />[Lamia Necromancer](https://www.bg-wiki.com/ffxi/Lamia_Necromancer)<br />[Lamia No 19](https://www.bg-wiki.com/ffxi/Lamia_No_19)<br />[Lamia Palace Guard](https://www.bg-wiki.com/ffxi/Lamia_Palace_Guard)<br />[Lamia Toxophilite](https://www.bg-wiki.com/ffxi/Lamia_Toxophilite)<br />[Lamie Bellydancer](https://www.bg-wiki.com/ffxi/Lamie_Bellydancer)<br />[Lamie Deathdancer](https://www.bg-wiki.com/ffxi/Lamie_Deathdancer)<br />[Lamie Necromancer](https://www.bg-wiki.com/ffxi/Lamie_Necromancer)<br />[Lamie Toxophilite](https://www.bg-wiki.com/ffxi/Lamie_Toxophilite)<br />[Lil' Apkallu](https://www.bg-wiki.com/ffxi/Lil%27_Apkallu)<br />[Medusa](https://www.bg-wiki.com/ffxi/Medusa)<br />[Merrow Bladedancer](https://www.bg-wiki.com/ffxi/Merrow_Bladedancer)<br />[Merrow Songstress](https://www.bg-wiki.com/ffxi/Merrow_Songstress)<br />[Merrow Typhoondancer](https://www.bg-wiki.com/ffxi/Merrow_Typhoondancer)<br />[Merrow Wavedancer](https://www.bg-wiki.com/ffxi/Merrow_Wavedancer)<br />[Nix Bladedancer](https://www.bg-wiki.com/ffxi/Nix_Bladedancer)<br />[Nix Songstress](https://www.bg-wiki.com/ffxi/Nix_Songstress)<br />[Nix Typhoondancer](https://www.bg-wiki.com/ffxi/Nix_Typhoondancer)<br />[Nix Wavedancer](https://www.bg-wiki.com/ffxi/Nix_Wavedancer)<br />[Qiqirn Treasure Hunter](https://www.bg-wiki.com/ffxi/Qiqirn_Treasure_Hunter)<br />[Qutrub](https://www.bg-wiki.com/ffxi/Qutrub)<br />[Soulflayer](https://www.bg-wiki.com/ffxi/Soulflayer)<br />[Zareehkl The Jubilant](https://www.bg-wiki.com/ffxi/Zareehkl_the_Jubilant)|[Arrapago Reef](https://www.bg-wiki.com/ffxi/Arrapago_Reef)| [Alexandrite](https://www.bg-wiki.com/ffxi/Alexandrite)<br />[Alexandrite](https://www.bg-wiki.com/ffxi/Alexandrite)<br />[Alexandrite](https://www.bg-wiki.com/ffxi/Alexandrite)<br />[Cotton coin purse](https://www.bg-wiki.com/ffxi/Ctn._Purse_(Alx.))<br />[Cotton coin purse](https://www.bg-wiki.com/ffxi/Ctn._Purse_(Alx.))      |25%<br />50%<br />100%<br />5%<br />10%|
 | | | | |
 |[Lamia Dancer](https://www.bg-wiki.com/ffxi/Lamia_Dancer)<br />[Lamia Dartist](https://www.bg-wiki.com/ffxi/Lamia_Dartist)<br />[Lamia Fatedealer](https://www.bg-wiki.com/ffxi/Lamia_Fatedealer)<br />[Lamia Graverobber](https://www.bg-wiki.com/ffxi/Lamia_Graverobber)<br />[Merrow Chantress](https://www.bg-wiki.com/ffxi/Merrow_Chantress)<br />[Merrow Icedancer](https://www.bg-wiki.com/ffxi/Merrow_Icedancer)<br />[Merrow Kabukidancer](https://www.bg-wiki.com/ffxi/Merrow_Kabukidancer)<br />[Merrow Shadowdancer](https://www.bg-wiki.com/ffxi/Merrow_Shadowdancer)<br />[Psycheflayer](https://www.bg-wiki.com/ffxi/Psycheflayer)<br />[Qiqirn Astrologer](https://www.bg-wiki.com/ffxi/Qiqirn_Astrologer)<br />[Qiqirn Treasure Hunter](https://www.bg-wiki.com/ffxi/Qiqirn_Treasure_Hunter)<br />[Qutrub](https://www.bg-wiki.com/ffxi/Qutrub)| [Arrapago Remnants](https://www.bg-wiki.com/ffxi/Arrapago_Remnants)| [Alexandrite](https://www.bg-wiki.com/ffxi/Alexandrite)<br />[Alexandrite](https://www.bg-wiki.com/ffxi/Alexandrite)<br />[Alexandrite](https://www.bg-wiki.com/ffxi/Alexandrite)<br />[Cotton coin purse](https://www.bg-wiki.com/ffxi/Ctn._Purse_(Alx.))<br />[Cotton coin purse](https://www.bg-wiki.com/ffxi/Ctn._Purse_(Alx.))      |25%<br />50%<br />100%<br />5%<br />10%|
@@ -27,22 +31,23 @@ Click below to view our changes.
 |<b>BATTLEFIELD<b/> | <b>ITEM<b/> | <b>DROP RATE<b/> | 
 |:---:|:---:|:---:|
 ||||
-|Copycat| Infinity Core     |  100%     |  
+|[Copycat](https://www.bg-wiki.com/ffxi/Copycat)| [Infinity Core](https://www.bg-wiki.com/ffxi/Infinity_Core)     |  100%     |  
 ||||
-|Early Bird Catches the Wyrm|Cup of Sweet Tea<br/>Ridill   | 100% <br/>5%  |
+|[Early Bird Catches the Wyrm](https://www.bg-wiki.com/ffxi/Early_Bird_Catches_the_Wyrm)|[Cup of Sweet Tea](https://www.bg-wiki.com/ffxi/Sweet_Tea)<br/>[Ridill](https://www.bg-wiki.com/ffxi/Ridill)   | 100% <br/>5%  |
 ||||
-|Horns of War|Defending Ring<br/> Savory Shank     |  5% <br/>100%       |
+|[Horns of War](https://www.bg-wiki.com/ffxi/Horns_of_War)|[Defending Ring](https://www.bg-wiki.com/ffxi/Defending_Ring)<br/> [Savory Shank](https://www.bg-wiki.com/ffxi/Savory_Shank)     |  5% <br/>100%       |
 ||||
-|Operation Desert Swarm|Infinity Core     |  100%     |  
+|[Operation Desert Swarm](https://www.bg-wiki.com/ffxi/Operation_Desert_Swarm)|[Antares Harness](https://www.bg-wiki.com/ffxi/Antares_Harness)<br/>[Infinity Core](https://www.bg-wiki.com/ffxi/Infinity_Core)     |  5%<br/>100%     |  
 ||||
-|The Hills are Alive|Hauteclaire<br/> Red Pondweed       | 5%<br/>100%  |
+|[The Hills are Alive](https://www.bg-wiki.com/ffxi/The_Hills_Are_Alive)|[Hauteclaire](https://www.bg-wiki.com/ffxi/Hauteclaire)<br/> [Red Pondweed](https://www.bg-wiki.com/ffxi/Red_Pondweed)       | 5%<br/>100%  |
 ||||
-|Today's Horoscope |Infinity Core     |  100%     |  
+|[Today's Horoscope](https://www.bg-wiki.com/ffxi/Today%27s_Horoscope) |[Infinity Core](https://www.bg-wiki.com/ffxi/Infinity_Core)     |  100%     |  
 </details>
 <details><summary>COP Wyrms</summary>  
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 |[**Jormungand**](https://www.bg-wiki.com/ffxi/Jormungand)       |   [Avalon Shield](https://www.bg-wiki.com/ffxi/Avalon_Shield)|  5%  |
 |                 | [Bahamut's Mask](https://www.bg-wiki.com/ffxi/Bahamut%27s_Mask)  |     5%       |
 |                 | [Bodb's Robe     ](https://www.bg-wiki.com/ffxi/Bodb%27s_Robe)|        15%    |
@@ -73,6 +78,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 | [**Amphisbaena**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
 | | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 24%|
 | | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
@@ -104,6 +110,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 |[**Angra Mainyu**](https://www.bg-wiki.com/ffxi/Angra_Mainyu)         |[Backlash Torque](https://www.bg-wiki.com/ffxi/Backlash_Torque)| 10% |
 | |[Nethercant Chain](https://www.bg-wiki.com/ffxi/Nethercant_Chain) | 20%|
 | |[Strigoi Ring](https://www.bg-wiki.com/ffxi/Strigoi_Ring) |5% |
@@ -188,6 +195,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 |[**Escha Byakko**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#byakko)  | [Assault Earring](https://www.bg-wiki.com/ffxi/Assault_Earring) |15% |
 | | [Balestarius](https://www.bg-wiki.com/ffxi/Balestarius) | 15%|
 | | [Cerberus Leather](https://www.bg-wiki.com/ffxi/Cerber._Leather) |60% |
@@ -255,6 +263,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ZONE** | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|<!--blank-->|
 |Vanguard Smithy <br />Vanguard Welldigger <br />Vanguard Shaman <br />Vanguard Tinkerer <br />Vanguard Armorer <br />Vanguard Hitman <br />Vanguard Pitfighter <br />Vanguard Alchemist <br />Vanguard Maestro <br />Vanguard Ambusher <br />Vanguard Necromancer <br />Vanguard Ronin <br />Vanguard Smithy <br />Vanguard Pitfighter <br />Vanguard Welldigger <br />Vanguard Alchemist <br />Vanguard Shaman <br />Vanguard Tinkerer <br />Vanguard Maestro <br />Vanguard Ronin <br />Vanguard Armorer <br />Vanguard Necromancer <br />Vanguard Ambusher <br />Vanguard Hitman| [Dynamis - Jeuno](https://www.bg-wiki.com/ffxi/Dynamis_-_Jeuno)| [Bagua Galero](https://www.bg-wiki.com/ffxi/Bagua_Galero)|9%|
 | | | | |
 |Vanguard Sentinel <br />Vanguard Assassin<br />Vanguard Skirmisher<br />Vanguard Visionary<br />Vanguard Liberator<br />Vanguard Exemplar<br />Vanguard Ogresoother<br />Vanguard Priest<br />Vanguard Inciter<br />Vanguard Chanter<br />Vanguard Prelate<br />Vanguard Partisan<br />Vanguard Salvager<br />Vanguard Oracle<br />Vanguard Persecutor| [Dynamis - Beaucedine](https://www.bg-wiki.com/ffxi/Dynamis_-_Beaucedine)| [Bagua Tunic](https://www.bg-wiki.com/ffxi/Bagua_Tunic)|9%|
@@ -269,6 +278,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ZONE** | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|<!--blank-->|
 |Vanguard Smithy <br />Vanguard Welldigger <br />Vanguard Shaman <br />Vanguard Tinkerer <br />Vanguard Armorer <br />Vanguard Hitman <br />Vanguard Pitfighter <br />Vanguard Alchemist <br />Vanguard Maestro <br />Vanguard Ambusher <br />Vanguard Necromancer <br />Vanguard Ronin <br />Vanguard Smithy <br />Vanguard Pitfighter <br />Vanguard Welldigger <br />Vanguard Alchemist <br />Vanguard Shaman <br />Vanguard Tinkerer <br />Vanguard Maestro <br />Vanguard Ronin <br />Vanguard Armorer <br />Vanguard Necromancer <br />Vanguard Ambusher <br />Vanguard Hitman| [Dynamis - Jeuno](https://www.bg-wiki.com/ffxi/Dynamis_-_Jeuno)|[Futhark Bandeau](https://www.bg-wiki.com/ffxi/Futhark_Bandeau)|9%|
 | | | | |
 |Vanguard Sentinel <br />Vanguard Assassin<br />Vanguard Skirmisher<br />Vanguard Visionary<br />Vanguard Liberator<br />Vanguard Exemplar<br />Vanguard Ogresoother<br />Vanguard Priest<br />Vanguard Inciter<br />Vanguard Chanter<br />Vanguard Prelate<br />Vanguard Partisan<br />Vanguard Salvager<br />Vanguard Oracle<br />Vanguard Persecutor| [Dynamis - Beaucedine](https://www.bg-wiki.com/ffxi/Dynamis_-_Beaucedine)| [Futhark Coat](https://www.bg-wiki.com/ffxi/Futhark_Coat)|9%|
@@ -284,6 +294,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 | [**Ash Dragon**](https://www.bg-wiki.com/ffxi/Ash_Dragon)             | [Dragon Staff](https://www.bg-wiki.com/ffxi/Dragon_Staff)|30% |
 | | |                                                                                 
 | [**Bune**](https://www.bg-wiki.com/ffxi/Bune)                   | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)|25%|
@@ -306,12 +317,14 @@ Click below to view our changes.
 
 |  **MONSTER**      |**ZONE** | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|<!--blank-->|
 |[Kaiser Behemoth](https://www.bg-wiki.com/ffxi/Kaiser_Behemoth) | [NW Apollyon](https://www.bg-wiki.com/ffxi/North_West_Apollyon) |[Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 10%|
 </details>
 <details><summary>Normal Monsters</summary>  
 
 |  **MONSTER**      | **ZONE** | **ITEM**   | **DROP RATE**|
 | :-------------:|:-----------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|<!--blank-->|
 | [**Eschan Proxie**](https://www.bg-wiki.com/ffxi/Eschan_Porxie) |[Escha - Ru'Aun](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)| [Bead Pouch](https://www.bg-wiki.com/ffxi/Bead_Pouch)    | 22%   |
 | | |[Porxie Pork](https://www.bg-wiki.com/ffxi/Porxie_Pork) |4% |
 | | | |
@@ -321,6 +334,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 | **Floor 20 Boss**|[Askar Gambieras](https://www.bg-wiki.com/ffxi/Askar_Gambieras)<br />[Denali Gamashes](https://www.bg-wiki.com/ffxi/Denali_Gamashes)<br />[Goliard Clogs](https://www.bg-wiki.com/ffxi/Goliard_Clogs) |5%|
 | | | |
 | **Floor 40 Boss**|[Askar Dirs](https://www.bg-wiki.com/ffxi/Askar_Dirs)<br />[Denali Kecks](https://www.bg-wiki.com/ffxi/Denali_Kecks)<br />[Goliard Trews](https://www.bg-wiki.com/ffxi/Goliard_Trews) |7%|
@@ -335,6 +349,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | -------------|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 |[**Brigandish Blade**](https://www.bg-wiki.com/ffxi/Brigandish_Blade)| [Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bldwd._Lumber) |10% |
 | | [Palladian Brass Ore](https://www.bg-wiki.com/ffxi/P._Brass_Ore) |10% |
 | | [Phrygian Ore](https://www.bg-wiki.com/ffxi/Phrygian_Ore) | 10%|
@@ -388,6 +403,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 |[**Cerberus**](https://www.bg-wiki.com/ffxi/Category:Cerberus)                | [Animator +1](https://www.bg-wiki.com/ffxi/Animator_%2B1) | 10%|
 | | [Antares Harness](https://www.bg-wiki.com/ffxi/Antares_Harness) | 5%|
 | | [Anu's Tiara](https://www.bg-wiki.com/ffxi/Anu%27s_Tiara) |15% |
@@ -464,6 +480,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 |[**Adamantoise**](https://www.bg-wiki.com/ffxi/Adamantoise)  | [Dark Ixion Horn](https://www.bg-wiki.com/ffxi/Dark_Ixion_Horn) |10%|
 | | [Dark Ixion Tail](https://www.bg-wiki.com/ffxi/Dark_Ixion_Tail) |10%|
 | | | |
@@ -489,6 +506,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
 | [**Buarainech**](https://www.bg-wiki.com/ffxi/Buarainech) | [Blunt Lance](https://www.bg-wiki.com/ffxi/Blunt_Lance) |12.5%|
 | | [Chunk of Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |55%|
 | | [Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) |15%|
