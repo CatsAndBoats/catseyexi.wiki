@@ -22,6 +22,23 @@ Click below to view our changes.
 |[Mamool Ja Bounder](https://www.bg-wiki.com/ffxi/Mamool_Ja_Bounder)<br />[Mamool Ja Savant](https://www.bg-wiki.com/ffxi/Mamool_Ja_Savant)<br />[Mamool Ja Sophist](https://www.bg-wiki.com/ffxi/Mamool_Ja_Sophist)<br />[Mamool Ja Zenist](https://www.bg-wiki.com/ffxi/Mamool_Ja_Zenist)<br />[Woodtroll Dark Knight](https://www.bg-wiki.com/ffxi/Woodtroll_Dark_Knight)<br />[Woodtroll Monk](https://www.bg-wiki.com/ffxi/Woodtroll_Monk)<br />[Woodtroll Ranger](https://www.bg-wiki.com/ffxi/Woodtroll_Ranger)<br />[Woodtroll Warrior](https://www.bg-wiki.com/ffxi/Woodtroll_Warrior)|[Wajaom Woodlands](https://www.bg-wiki.com/ffxi/Wajaom_Woodlands)|[Alexandrite](https://www.bg-wiki.com/ffxi/Alexandrite)<br />[Alexandrite](https://www.bg-wiki.com/ffxi/Alexandrite)<br />[Alexandrite](https://www.bg-wiki.com/ffxi/Alexandrite)<br />[Cotton coin purse](https://www.bg-wiki.com/ffxi/Ctn._Purse_(Alx.))<br />[Cotton coin purse](https://www.bg-wiki.com/ffxi/Ctn._Purse_(Alx.))      |25%<br />50%<br />100%<br />5%<br />10%|
 
 </details>
+<details><summary>Burning Circle Notorious Monster</summary> 
+
+|<b>BATTLEFIELD<b/> | <b>ITEM<b/> | <b>DROP RATE<b/> | 
+|:---:|:---:|:---:|
+||||
+|Copycat| Infinity Core     |  100%     |  
+||||
+|Early Bird Catches the Wyrm|Cup of Sweet Tea<br/>Ridill   | 100% <br/>5%  |
+||||
+|Horns of War|Defending Ring<br/> Savory Shank     |  5% <br/>100%       |
+||||
+|Operation Desert Swarm|Infinity Core     |  100%     |  
+||||
+|The Hills are Alive|Hauteclaire<br/> Red Pondweed       | 5%<br/>100%  |
+||||
+|Today's Horoscope |Infinity Core     |  100%     |  
+</details>
 <details><summary>COP Wyrms</summary>  
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
