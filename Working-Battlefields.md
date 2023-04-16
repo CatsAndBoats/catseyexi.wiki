@@ -20,7 +20,7 @@ Click below to view the data.
 |[Moa Constrictors](https://www.bg-wiki.com/ffxi/Moa_Constrictors)	|Uncapped|	[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	 | 6	| 	:x:           |
 |[Royal Ramble](https://www.bg-wiki.com/ffxi/Royale_Ramble)	    |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)|	6	| 	:x:        |
 |[Seasons Greetings](https://www.bg-wiki.com/ffxi/Seasons_Greetings)	|Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	| 6	    |	:x:           |
-|[Early Bird Catches The Wyrm](https://www.bg-wiki.com/ffxi/Early_Bird_Catches_the_Wyrm)	|Uncapped|	[Themis Orb](https://www.bg-wiki.com/ffxi/Themis_Orb)|	18	 |	:x:|
+|[Early Bird Catches The Wyrm](https://www.bg-wiki.com/ffxi/Early_Bird_Catches_the_Wyrm)	|Uncapped|	[Themis Orb](https://www.bg-wiki.com/ffxi/Themis_Orb)|	18	 |	:white_check_mark:|
 
 </details>
 <details><summary><b><u>Chamber Of Oracles<u/><b/></summary>
@@ -28,8 +28,8 @@ Click below to view the data.
 |  **Battlefield**      | **Level Cap** | **Orb**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |[Legion XI Comitatensis](https://www.bg-wiki.com/ffxi/Legion_XI_Comitatensis)	|60	        |[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	    |6	|:white_check_mark:    |
-|[The Scarlet King](https://www.bg-wiki.com/ffxi/The_Scarlet_King)	    |Uncapped	|[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	|6	|	:x: |
-|[Cactuar Suave](https://www.bg-wiki.com/ffxi/Cactuar_Suave)	        |Uncapped	|[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	    |6	|	:x: |
+|[The Scarlet King](https://www.bg-wiki.com/ffxi/The_Scarlet_King)	    |Uncapped	|[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	|6	|	:white_check_mark: |
+|[Cactuar Suave](https://www.bg-wiki.com/ffxi/Cactuar_Suave)	        |Uncapped	|[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	    |6	|	:white_check_mark: |
 |[Eye Of The Storm](https://www.bg-wiki.com/ffxi/Eye_of_the_Storm)	    |Uncapped	|[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)	|6	|	:white_check_mark: |
 
 </details>
@@ -75,7 +75,7 @@ Click below to view the data.
 |[Contaminated Colosseum](https://www.bg-wiki.com/ffxi/Contaminated_Colosseum)	 |Uncapped|	[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	|6		|:white_check_mark:|
 |[Today's Horoscope](https://www.bg-wiki.com/ffxi/Today%27s_Horoscope)	     |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)|	6	|	:x:|
 |[Double Dragonian](https://www.bg-wiki.com/ffxi/Double_Dragonian)	     |Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)|	6	|	:white_check_mark:|
-|[Horns Of War](https://www.bg-wiki.com/ffxi/Horns_of_War)	         |Uncapped|	[Themis Orb](https://www.bg-wiki.com/ffxi/Themis_Orb)	|18	|	:x:|
+|[Horns Of War](https://www.bg-wiki.com/ffxi/Horns_of_War)	         |Uncapped|	[Themis Orb](https://www.bg-wiki.com/ffxi/Themis_Orb)	|18	|	:white_check_mark:|
 </details>
 <details><summary><b><u>Qu'Bia Arena<u/><b/></summary>
 
@@ -110,14 +110,14 @@ Click below to view the data.
 |[Crustacean Conundrum](https://www.bg-wiki.com/ffxi/Crustacean_Conundrum)	    |20|	[Cloudy Orb](https://www.bg-wiki.com/ffxi/Cloudy_Orb)	|3|		:x: |
 |[Birds Of A Feather](https://www.bg-wiki.com/ffxi/Birds_of_a_Feather)	        |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |3|		:white_check_mark:|
 |[Grove Guardians](https://www.bg-wiki.com/ffxi/Grove_Guardians)	        |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |6|		:white_check_mark:|
-|[Royal Jelly](https://www.bg-wiki.com/ffxi/Royal_Jelly_(BCNM))	            |40|	[Star Orb](https://www.bg-wiki.com/ffxi/Star_Orb)	|3|		:x: |
+|[Royal Jelly](https://www.bg-wiki.com/ffxi/Royal_Jelly_(BCNM))	            |40|	[Star Orb](https://www.bg-wiki.com/ffxi/Star_Orb)	|3|		:white_check_mark: |
 |[The Worm's Turn](https://www.bg-wiki.com/ffxi/The_Worm%27s_Turn)	        |40|	[Star Orb](https://www.bg-wiki.com/ffxi/Star_Orb)	|6|		:white_check_mark:|
 |[The Final Bout](https://www.bg-wiki.com/ffxi/The_Final_Bout)	            |50|	[Comet Orb](https://www.bg-wiki.com/ffxi/Comet_Orb)	|3|		:x: |
 |[3,2,1...](https://www.bg-wiki.com/ffxi/3,_2,_1...)	                |50|	[Comet Orb](https://www.bg-wiki.com/ffxi/Comet_Orb)	|6|		:white_check_mark:|
 |[Up In Arms](https://www.bg-wiki.com/ffxi/Up_in_Arms)	                |60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|3|		:white_check_mark:|
 |[Grimshell Shocktroopers](https://www.bg-wiki.com/ffxi/Grimshell_Shocktroopers)	|60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|6|		:white_check_mark:|
 |[Prehistoric Pigeons](https://www.bg-wiki.com/ffxi/Prehistoric_Pigeons)	    |Uncapped|	[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	 |6	|	:x:   |
-|[Operation Desert Swarm	](https://www.bg-wiki.com/ffxi/Operation_Desert_Swarm)    |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb) |6	|	:x:    |
-|[Copycat](https://www.bg-wiki.com/ffxi/Copycat)	                |Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	 |6	|	:x:   |
-|[The Hills Are Alive](https://www.bg-wiki.com/ffxi/The_Hills_Are_Alive)	    |Uncapped|	[Themis Orb](https://www.bg-wiki.com/ffxi/Themis_Orb)	 |18|		:x:|
+|[Operation Desert Swarm	](https://www.bg-wiki.com/ffxi/Operation_Desert_Swarm)    |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb) |6	|	:white_check_mark:    |
+|[Copycat](https://www.bg-wiki.com/ffxi/Copycat)	                |Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	 |6	|	:white_check_mark:   |
+|[The Hills Are Alive](https://www.bg-wiki.com/ffxi/The_Hills_Are_Alive)	    |Uncapped|	[Themis Orb](https://www.bg-wiki.com/ffxi/Themis_Orb)	 |18|		:white_check_mark:|
 </details>
