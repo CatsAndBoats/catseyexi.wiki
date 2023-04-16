@@ -1,7 +1,8 @@
 ---
 ![image](https://user-images.githubusercontent.com/108164867/232171387-8660a9c4-b9c7-4795-87d7-6e520bd2e02d.png)
 # About
-This is the documentation for our custom changes to [HELM](https://www.bg-wiki.com/ffxi/Category:Gathering).
+This is the documentation for our custom changes to [HELM](https://www.bg-wiki.com/ffxi/Category:Gathering).  
+ Only items that have been modified or added will be listed below. All other [HELM](https://www.bg-wiki.com/ffxi/Category:Gathering) results will follow [BG Wiki](https://www.bg-wiki.com/ffxi/Main_Page). 
 
 ## Harvesting  
 [Harvesting](https://www.bg-wiki.com/ffxi/Harvesting) changes  
