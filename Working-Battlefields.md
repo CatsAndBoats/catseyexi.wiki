@@ -73,7 +73,7 @@ Click below to view the data.
 |[Dismemberment Brigade](https://www.bg-wiki.com/ffxi/Dismemberment_Brigade)	 |60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|6	|	:white_check_mark:|
 |[Shots In The Dark](https://www.bg-wiki.com/ffxi/Shots_in_the_Dark)	     |60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|3	|	:x:|
 |[Contaminated Colosseum](https://www.bg-wiki.com/ffxi/Contaminated_Colosseum)	 |Uncapped|	[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	|6		|:white_check_mark:|
-|[Today's Horoscope](https://www.bg-wiki.com/ffxi/Today%27s_Horoscope)	     |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)|	6	|	:x:|
+|[Today's Horoscope](https://www.bg-wiki.com/ffxi/Today%27s_Horoscope)	     |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)|	6	|	:white_check_mark:|
 |[Double Dragonian](https://www.bg-wiki.com/ffxi/Double_Dragonian)	     |Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)|	6	|	:white_check_mark:|
 |[Horns Of War](https://www.bg-wiki.com/ffxi/Horns_of_War)	         |Uncapped|	[Themis Orb](https://www.bg-wiki.com/ffxi/Themis_Orb)	|18	|	:white_check_mark:|
 </details>
