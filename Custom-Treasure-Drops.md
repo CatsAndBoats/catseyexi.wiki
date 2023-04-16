@@ -39,7 +39,7 @@ Click below to view our changes.
 ||||
 |[Operation Desert Swarm](https://www.bg-wiki.com/ffxi/Operation_Desert_Swarm)|[Antares Harness](https://www.bg-wiki.com/ffxi/Antares_Harness)<br/>[Infinity Core](https://www.bg-wiki.com/ffxi/Infinity_Core)     |  5%<br/>100%     |  
 ||||
-|[The Hills are Alive](https://www.bg-wiki.com/ffxi/The_Hills_Are_Alive)|[Hauteclaire](https://www.bg-wiki.com/ffxi/Hauteclaire)<br/> [Red Pondweed](https://www.bg-wiki.com/ffxi/Red_Pondweed)       | 5%<br/>100%  |
+|[The Hills are Alive](https://www.bg-wiki.com/ffxi/The_Hills_Are_Alive)|[Hauteclaire](https://www.bg-wiki.com/ffxi/Hauteclaire)<br/> [Red Pondweed](https://www.bg-wiki.com/ffxi/Red_Pondweed)       | 10%<br/>100%  |
 ||||
 |[Today's Horoscope](https://www.bg-wiki.com/ffxi/Today%27s_Horoscope) |[Infinity Core](https://www.bg-wiki.com/ffxi/Infinity_Core)     |  100%     |  
 </details>
