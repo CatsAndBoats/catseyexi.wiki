@@ -306,7 +306,9 @@ Click below to view our changes.
 | [**Novv the Whitehearted**](https://www.bg-wiki.com/ffxi/Novv_the_Whitehearted)  | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |  10%  |
 | | |                                                                                 |
 | [**Ocean Sahagin**](https://www.bg-wiki.com/ffxi/Ocean_Sahagin)          | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |     33%       |
-| | |                                                                                 |
+| | |    
+| [Oupire](https://www.bg-wiki.com/ffxi/Oupire)|    [Hagun](https://www.bg-wiki.com/ffxi/Hagun) | 15%|
+| | |                                                                          |
 | [**Roc**](https://www.bg-wiki.com/ffxi/Roc)                    | [Shining Cloth](https://www.bg-wiki.com/ffxi/Shining_Cloth) |     25%                 |
 | | |                                                                                 |
 | [**Ungur**](https://www.bg-wiki.com/ffxi/Ungur)                  | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)|        25%    |
