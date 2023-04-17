@@ -330,6 +330,21 @@ Click below to view our changes.
 | | | |
 | **Floor 100 Boss** |[Askar Zucchetto](https://www.bg-wiki.com/ffxi/Askar_Zucchetto) <br />[Denali Bonnet](https://www.bg-wiki.com/ffxi/Denali_Bonnet) <br />[Goliard Chapeau](https://www.bg-wiki.com/ffxi/Goliard_Chapeau)|10%|
 </details>
+
+<details><summary>Sea</summary>  
+
+|  **MONSTER**      | **ITEM**   | **DROP RATE**|
+| -------------|:-------------:|:-------------:|
+|<!--blank-->|<!--blank-->|<!--blank-->|
+|[Jailer of Hope](https://www.bg-wiki.com/ffxi/Jailer_of_Hope)| [High Quality Phuabo Organ](https://www.bg-wiki.com/ffxi/H.Q._Phuabo_Org.)<br/>[High Quality Phuabo Organ](https://www.bg-wiki.com/ffxi/H.Q._Phuabo_Org.)<br/>[High Quality Phuabo Organ](https://www.bg-wiki.com/ffxi/H.Q._Phuabo_Org.)<br/>[Hope Torque](https://www.bg-wiki.com/ffxi/Hope_Torque)<br/>[Square Of Galateia](https://www.bg-wiki.com/ffxi/Galateia)<br/>[Square Of Galateia](https://www.bg-wiki.com/ffxi/Galateia)<br/>[Square Of Galateia](https://www.bg-wiki.com/ffxi/Galateia)           | 24%<br/>24%<br/>24%<br/>15%<br/>24%<br/>24%<br/>24%         |
+| | | |
+|[Jailer of Justice](https://www.bg-wiki.com/ffxi/Jailer_of_Justice)|[High Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ)<br/>[High Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ)<br/>[High Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ)<br/>[Chunk of Kunwu Ore](https://www.bg-wiki.com/ffxi/Kunwu_Iron)<br/>[Chunk of Kunwu Ore](https://www.bg-wiki.com/ffxi/Kunwu_Iron)<br/>[Chunk of Kunwu Ore](https://www.bg-wiki.com/ffxi/Kunwu_Iron)<br/>[justice torque](https://www.bg-wiki.com/ffxi/Justice_Torque)        | 24%<br/>24%<br/>24%<br/>24%<br/>24%<br/>24%<br/>15%          |
+| | | |
+|[Jailer of Love](https://www.bg-wiki.com/ffxi/Jailer_of_Love)| [Love Torque](https://www.bg-wiki.com/ffxi/Love_Torque)<br/>[Square of Kejusu Satin](https://www.bg-wiki.com/ffxi/Kejusu_Satin)<br/>[Square of Kejusu Satin](https://www.bg-wiki.com/ffxi/Kejusu_Satin)<br/>[Square of Kejusu Satin](https://www.bg-wiki.com/ffxi/Kejusu_Satin)<br/>[Yorva Organ](https://www.bg-wiki.com/ffxi/Yovra_Organ)<br/>[Yorva Organ](https://www.bg-wiki.com/ffxi/Yovra_Organ)   |  15%<br/>24%<br/>24%<br/>24%<br/>24%<br/>24%         |
+| | | |
+|[Jailer of Prudence](https://www.bg-wiki.com/ffxi/Jailer_of_Prudence)| [Beech Log](https://www.bg-wiki.com/ffxi/Beech_Log)<br/>[High Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.)<br/>[High Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.)<br/>[High Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.)<br/>[Mercurial Kris](https://www.bg-wiki.com/ffxi/Mercurial_Kris)<br/>[Prudence Torque](https://www.bg-wiki.com/ffxi/Prudence_Torque)<br/>[Toreador's Ring](https://www.bg-wiki.com/ffxi/Toreador%27s_Ring)       | 24%<br/>24%<br/>24%<br/>24%<br/>15%<br/>15%<br/>15%       |
+</details>
+
 <details><summary>Sky</summary>  
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
