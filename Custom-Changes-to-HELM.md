@@ -14,7 +14,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |[Felicifruit](https://www.bg-wiki.com/ffxi/Felicifruit)| Rare|
 |[Kitron](https://www.bg-wiki.com/ffxi/Kitron)| Uncommon|
 
-### [Wajoam Woodlands](https://www.bg-wiki.com/ffxi/Wajaom_Woodlands)
+### [Wajaom Woodlands](https://www.bg-wiki.com/ffxi/Wajaom_Woodlands)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
@@ -60,6 +60,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
 |[Jacaranda Log](https://www.bg-wiki.com/ffxi/Jacaranda_Log)| uncommon|
+|[Persikos](https://www.bg-wiki.com/ffxi/Persikos) | Common|
 
 ### [Yhoator Jungle](https://www.bg-wiki.com/ffxi/Yhoator_Jungle)
 | <b>Item<b/> |<b>Rarity<b/> | 
