@@ -29,6 +29,7 @@
 * [Curio Vendor Moogles](https://github.com/CatsEyeXI/catseyexi/wiki/Curio-Vendor-Moogle)
 * [Garbagio](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)
 * [Gobbie Mystery Box Merit Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Gobbie-Mystery-Box-Merit-Point-Exchange)
+* [Hunter | Weekly HNM Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Hunter-%7C-Weekly-HNM-Quest)
 * [Mnejing's Puppetmaster Shop](https://github.com/CatsAndBoats/catseyexi/wiki/Mnejing's-Puppetmaster-Shop)
 * [Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto)
 * [Organ-Harvester](https://github.com/CatsAndBoats/catseyexi/wiki/Organ-Harvester)
@@ -55,7 +56,6 @@
 * [Salvage Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Salvage-Gear)
 * [Sky 2.0](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun))
 * [Synergy Items](https://github.com/CatsEyeXI/catseyexi/wiki/Synergy-Items)
-* [Weekly HNM Hunt System](https://github.com/CatsEyeXI/catseyexi/wiki/Weekly-HNM-Hunt-System)
 * [Working Battlefields](https://github.com/CatsAndBoats/catseyexi/wiki/Working-Battlefields)
 * [ZNM](https://github.com/CatsEyeXI/catseyexi/wiki/Zeni-Notorious-Monsters)
 
