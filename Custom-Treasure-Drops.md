@@ -79,32 +79,15 @@ Click below to view our changes.
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
 |<!--blank-->|<!--blank-->|<!--blank-->|
-| [**Amphisbaena**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
-| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 24%|
-| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
-| | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
-| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
+| [**Amphisbaena**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat)<br/>[Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov)<br/>[Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore)<br/>[Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale)<br/>[Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) | 20%<br/>24%<br/>15%<br/>10%<br/>15%|
 | | | |
-| [**Bahamut**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | Cipher of Lhu's alter ego (Matsui-P) | 24%|
-| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
-| | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
-| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
+| [**Bahamut**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | Cipher of Lhu's alter ego (Matsui-P)<br/>[Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore)<br/>[Hagun](https://www.bg-wiki.com/ffxi/Hagun)<br/>[Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale)<br/>[Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) | 24%<br/>15%<br/>10%<br/>10%<br/>15%|
 | | | |
-| [**Battosai**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
-| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 24%|
-| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
-| | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
-| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
+| [**Battosai**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat)<br/>[Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov)<br/>[Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore)<br/>[Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale)<br/>[Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) | 20%<br/>24%<br/>15%<br/>10%<br/>15%|
 | | | |
-| [**Helga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
-| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
-| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
+| [**Helga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat)<br/>[Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore)<br/>[Mercurial Kris](https://www.bg-wiki.com/ffxi/Mercurial_Kris)<br/>[Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) | 20%<br/>15%<br/>10%<br/>15%|
 | | | |
-| [**Tortuga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
-| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 24%|
-| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
-| | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
-| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
+| [**Tortuga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat)<br/>[Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov)<br/>[Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore)<br/>[Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale)<br/>[Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) | 20%<br/>24%<br/>15%<br/>10%<br/>15%|
 </details>
 <details><summary>Dynamis</summary>  
 
