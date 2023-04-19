@@ -9,7 +9,8 @@ Introducing the new custom daily quest system! Players can complete up to five q
 Speak with one of the five goblin npcs in Lower Jeuno (H-8) to take on the daily quests.
 
 |  **NPC**      | **REWARD**         | **OBJECTIVE**|
-| ------------- |:-------------:|    :-------------:               |
+| ------------- |:-------------:|    :-------------:    
+| | | |           
 | Fishstix | 100 Obsidian Fragments | Find a “secret” treasure chest in a random zone |
 |  Murdoc    |   200 Obsidian Fragments |Kill a random amount of a certain random type of mob in a random zone|
 |  Mistrix       |      300 Obsidian Fragments| Craft a random signed normal quality item |
@@ -63,6 +64,7 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 
 |  **OBSIDIAN FRAGMENTS**  | **REWARD**       |    **REQUIREMENT**         |
 |:-------------: |:-------------:| 	:-------------:|
+| | | |
 |	700      | Vile Elixir               |                           |
 |   800      | Battledore                |                           |
 |   800      | Charm Wand                |                           |
@@ -257,9 +259,9 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 |   10500    | Sweet Tea                 |                           |
 |   10500    | Savory Shank              |                           |
 |   10500    | Red Pondweed              |                           |
-|   10500    | Raja's Ring               |`CoP: Dawn`                |
-|   10500    | Tamas Ring                |`CoP: Dawn`                |
-|   10500    | Sattva Ring               |`CoP: Dawn`                |
+|   10500    | Raja's Ring               |`Jeuno: Apocalypse Nigh`                |
+|   10500    | Tamas Ring                |`Jeuno: Apocalypse Nigh`                |
+|   10500    | Sattva Ring               |`Jeuno: Apocalypse Nigh`                |
 |   10500    | Static Earring            |`Jeuno: Apocalypse Nigh`   |
 |   10500    | Magnetic Earring          |`Jeuno: Apocalypse Nigh`   |
 |   10500    | Hollow Earring            |`Jeuno: Apocalypse Nigh`   |
