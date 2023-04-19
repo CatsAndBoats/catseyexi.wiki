@@ -37,28 +37,29 @@ These HNMs can be popped with an item that drops from their NQ version (or obtai
 
 ### HNMs in our custom system
 
-* Fafnir
-* Nidhogg
 * Adamantoise
+* Argus
 * Aspidochelone
 * Behemoth
-* King Behemoth
-* Khimaira
-* Cerberus
-* Hydra
-* Simurgh
-* Shikigami Weapon
-* Serket
-* Argus
-* Leech King
 * Bune
+* Cerberus
+* Fafnir
 * Guivre
-* Roc
-* Lord of Onzozo
-* Tiamat
-* Jormugand
-* Vrtra
-* Gurfurlur the Menacing
-* Medusa
 * Gulool Ja Ja
+* Gurfurlur the Menacing
 * Hundredfaced Hapool Ja
+* Hydra
+* Jormugand
+* Khimaira
+* King Arthro
+* King Behemoth
+* Leech King
+* Lord of Onzozo
+* Medusa
+* Nidhogg
+* Roc
+* Serket
+* Shikigami Weapon
+* Simurgh
+* Tiamat
+* Vrtra
