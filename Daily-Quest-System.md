@@ -52,9 +52,10 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 
 |  **REWARD**  | **REQUIREMENT**       |  
 | :-------------: |:-------------:| 	
-|  Apoc Nigh earrings| `Jeuno: Apocalypse Nigh - Completed`|
-|	COP rings     | `CoP: Dawn - Completed`          |
-| Divine Might earrings| `RoZ: The Celestial Nexus - Completed`|
+| | |
+|  Apoc Nigh earrings| [Apocalypse Nigh](https://www.bg-wiki.com/ffxi/Apocalypse_Nigh) - Completed|
+|	COP rings     | [Apocalypse Nigh](https://www.bg-wiki.com/ffxi/Apocalypse_Nigh) - Completed          |
+| Divine Might earrings| [The Celestial Nexus](https://www.bg-wiki.com/ffxi/The_Celestial_Nexus) - Completed|
 
 </details>
 <details><summary> Reward Table, click to open </summary>             
