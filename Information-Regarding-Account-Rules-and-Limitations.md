@@ -15,7 +15,7 @@ A: You are allowed upto 2 maximum in-game characters. This can either be one acc
 
 **Q: Can I have two active characters on the same account?** 
 
-A: Yes! You are allowed 2 maximum active characters on our server! 
+A: No. Players are limited to a maximum of 2 characters per household/IP address.  New accounts are limited to 1 character, resulting in a maximum of 2 accounts per person. Please choose carefully when selecting your character name and race.  The staff have removed the ability for players to delete their own characters, so make sure you choose wisely. You will be stuck with the characters you create!  
 
 ***
 
