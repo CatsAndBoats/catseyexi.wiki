@@ -96,12 +96,13 @@ Log in and at the top click database tools and then items.
 Click below to view the suggested skill up path for your craft. Crafting kits are sold by guild vendors. They increase exponentially in cost as you level up.
 <details><summary>Alchemy</summary>
 
-| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
-| ------------- |:-------------:|    :-------------:|	
+| **NATURAL SKILL CAP**	|      **RECIPE**        |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **NOTES** |
+| ------------- |:-------------:|    :-------------|	
+| | | |
 |0-50	|Alchemy Kits          |                     |
 |6	    |[Tsurara](https://www.bg-wiki.com/ffxi/Tsurara)|                     |
 |9	    |[Cornstarch](https://www.bg-wiki.com/ffxi/Cornstarch)|                     |
-|11	    |[Poison Dust](https://www.bg-wiki.com/ffxi/Poison_Dust)          |Giant stinger from bees in Wajaom Woodlands.|
+|11	    |[Poison Dust](https://www.bg-wiki.com/ffxi/Poison_Dust)          |<ul><li>Giant stinger from bees in Wajaom Woodlands</li></ul>|
 |16	    |[Mercury](https://www.bg-wiki.com/ffxi/Mercury)|                     |
 |18	    |[Poison Potion](https://www.bg-wiki.com/ffxi/Poison_Potion)|                     |
 |24	    |[Silent Oil](https://www.bg-wiki.com/ffxi/Silent_Oil)|                     |
@@ -114,21 +115,22 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 |60	    |[Hi-Potion](https://www.bg-wiki.com/ffxi/Hi-Potion)|                     |
 |61	    |[Venom Dust](https://www.bg-wiki.com/ffxi/Venom_Dust)|                     |
 |68	    |[Venom Potion](https://www.bg-wiki.com/ffxi/Venom_Potion)|                     |
-|71	    |[Holy Maul](https://www.bg-wiki.com/ffxi/Holy_Maul)|Buy maul from sparks shop.|
+|71	    |[Holy Maul](https://www.bg-wiki.com/ffxi/Holy_Maul)|<ul><li>Buy maul from sparks shop</li></ul>|
 |75	    |[Venom Kukri](https://www.bg-wiki.com/ffxi/Venom_Kukri)|                     |
-|78	    |[Paralyze Potion](https://www.bg-wiki.com/ffxi/Paralyze_Potion)|Buy paralysis dust from Lower Jeuno goblin shop.|
-|81	    |[Holy Wand](https://www.bg-wiki.com/ffxi/Holy_Wand)|Buy mythic wands from sparks shop.|
-|86         |[Stun Kukri](https://www.bg-wiki.com/ffxi/Stun_Kukri)|Buy cermet kukri from sparks shop.|
+|78	    |[Paralyze Potion](https://www.bg-wiki.com/ffxi/Paralyze_Potion)|<ul><li>Buy paralysis dust from Lower Jeuno goblin shop</li></ul>|
+|81	    |[Holy Wand](https://www.bg-wiki.com/ffxi/Holy_Wand)|<ul><li>Buy mythic wands from sparks shop</li></ul>|
+|86         |[Stun Kukri](https://www.bg-wiki.com/ffxi/Stun_Kukri)|<ul><li>Buy cermet kukri from sparks shop</li></ul>|
 |87	    |[Holy Leather](https://www.bg-wiki.com/ffxi/Holy_Leather)|                     |
-|91         |[Mamushito](https://www.bg-wiki.com/ffxi/Mamushito)|Buy shinobi-gatana from sparks shop.|
+|91         |[Mamushito](https://www.bg-wiki.com/ffxi/Mamushito)|<ul><li>Buy shinobi-gatana from sparks shop</li></ul>|
 |93	    |[Icarus Wing](https://www.bg-wiki.com/ffxi/Icarus_Wing)       |                     |
-|97	    |[Ice Shield](https://www.bg-wiki.com/ffxi/Ice_Shield)|Buy diamond shield from sparks shop.|
-|102	    |[Sun Water](https://www.bg-wiki.com/ffxi/Sun_Water)|Philosopher's stone can be obtained from chocobo digging in east and west Altepa Desert. |
+|97	    |[Ice Shield](https://www.bg-wiki.com/ffxi/Ice_Shield)|<ul><li>Buy diamond shield from sparks shop</li></ul>|
+|102	    |[Sun Water](https://www.bg-wiki.com/ffxi/Sun_Water)|<ul><li>Philosopher's stone can be obtained from chocobo digging in east and west Altepa Desert</li></ul> |
 </details>
 <details><summary>Bonecraft</summary>
 
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|	
+| | | |
 |0-50	    |Bonecraft Kits          |                  |
 |4	    |[Bone Hairpin            ](https://www.bg-wiki.com/ffxi/Bone_Hairpin)|                  |
 |10	    |[Bone Arrowheads         ](https://www.bg-wiki.com/ffxi/Bone_Arrowhd.)|                  |
@@ -156,18 +158,19 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 </details>
 <details><summary>Clothcraft</summary>
 
-| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
-| ------------- |:-------------:|    :-------------:|	
+| **NATURAL SKILL CAP**	|      **RECIPE**        | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTES**|
+| ------------- |:-------------:|    :-------------|	
+| | | |
 |0-50	    |Clothcraft Kits            |                 |             
-|3	    |[Grass Thread](https://www.bg-wiki.com/ffxi/Grass_Thread)               |                 |
-|4	    |[Grass Cloth](https://www.bg-wiki.com/ffxi/Grass_Cloth)                |                 |
+|3	    |[Grass Thread](https://www.bg-wiki.com/ffxi/Grass_Thread)|<ul><li>Skill up on this recipe until level 6</li></ul>|
+|4	    |[Grass Cloth](https://www.bg-wiki.com/ffxi/Grass_Cloth)|<ul><li>Skill up on this recipe until level 7</li></ul>|
 |8	    |[Cape](https://www.bg-wiki.com/ffxi/Cape)                       |                 |
-|11	    |[Cotton Thread](https://www.bg-wiki.com/ffxi/Cotton_Thread)              |                 |
-|12	    |[Cotton Cloth](https://www.bg-wiki.com/ffxi/Cotton_Cloth)               |                 |
+|11	    |[Cotton Thread](https://www.bg-wiki.com/ffxi/Cotton_Thread)|<ul><li>Skill up on this recipe until level 16</li></ul>|
+|12	    |[Cotton Cloth](https://www.bg-wiki.com/ffxi/Cotton_Cloth)|<ul><li>Skill up on this recipe until level 17</li></ul>|
 |18	    |[Cotton Cape](https://www.bg-wiki.com/ffxi/Cotton_Cape)                |                 |
 |22	    |[Linen Cloth](https://www.bg-wiki.com/ffxi/Linen_Cloth)                |                 |
 |27	    |[Linen Robe](https://www.bg-wiki.com/ffxi/Linen_Robe)                 |                 |
-|32	    |[Linen Slacks](https://www.bg-wiki.com/ffxi/Linen_Slacks)               |                 |
+|31	    |[Soil Hachimaki](https://www.bg-wiki.com/ffxi/Soil_Hachimaki)|                 |
 |35	    |[Wool Thread](https://www.bg-wiki.com/ffxi/Wool_Thread)                |                 |
 |37	    |[Wool Cloth](https://www.bg-wiki.com/ffxi/Wool_Cloth)                 |                 |
 |43	    |[Hemp Gorget](https://www.bg-wiki.com/ffxi/Hemp_Gorget)                |                 |
@@ -187,7 +190,7 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 |88	    |[Wamoura Silk](https://www.bg-wiki.com/ffxi/Wamoura_Silk)          |                 |
 |90         |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth)| |
 |94	    |[Rainbow Cape](https://www.bg-wiki.com/ffxi/Rainbow_Cape)              |                 |
-|98	    |[Wyrdweave](https://www.bg-wiki.com/ffxi/Wyrdweave)            |Farm the wyrdstrand from king crawlers in Crawler's Nest.|
+|98	    |[Wyrdweave](https://www.bg-wiki.com/ffxi/Wyrdweave)            |<ul><li>Farm the wyrdstrand from king crawlers in Crawler's Nest</li></ul>|
 |100	    |[Swith Cape](https://www.bg-wiki.com/ffxi/Swith_Cape)                |                 |
 |103       |[Spolia Chapeau](https://www.bg-wiki.com/ffxi/Spolia_Chapeau)| |
 </details>
@@ -195,6 +198,7 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|	
+| | | |
 |0-50	|Cooking Kits           |                |
 |3	    |[Carrot Broth           ](https://www.bg-wiki.com/ffxi/Carrot_Broth)|                |
 |4	    |[Hard-boiled Egg        ](https://www.bg-wiki.com/ffxi/Hard-boiled_Egg)|                |
@@ -222,8 +226,9 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 </details>
 <details><summary>Goldsmithing</summary>
 
-| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
-| ------------- |:-------------:|    :-------------:|
+| **NATURAL SKILL CAP**	|      **RECIPE**        | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTES** |
+| ------------- |:-------------:|    :-------------|
+| | | |
 |0-50	|Goldsmithing Kits        |                         |
 |3	    |[Copper Ingot](https://www.bg-wiki.com/ffxi/Copper_Ingot)             |                         |
 |9	    |[Brass Hairpin](https://www.bg-wiki.com/ffxi/Brass_Ingot)            |                         |
@@ -240,11 +245,11 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 |75	    |[Jadeite Ring](https://www.bg-wiki.com/ffxi/Jadeite_Ring)             |                         |
 |81	    |[Zircon](https://www.bg-wiki.com/ffxi/Zircon)                   |                         |
 |85	    |[Platinum Bangles](https://www.bg-wiki.com/ffxi/Platinum_Bangles)         |                         |
-|89         |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Orichalcum_Ingot)         |Orichalcum ores can be obtained with chocobo digging in Bhaflau Thickets and Rolanberry Fields. They are also added as a custom drop to mining in Halvung and Ifrit's Cauldron.
+|89         |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Orichalcum_Ingot)         |<ul><li>Orichalcum ores can be obtained with chocobo digging in Bhaflau Thickets and Rolanberry Fields</li></br><li>They are also added as a custom drop to mining in Halvung and Ifrit's Cauldron</li></ul>
 |92	    |[Muscle Belt](https://www.bg-wiki.com/ffxi/Muscle_Belt)              |                         |
 |95	    |[Ruby Ring](https://www.bg-wiki.com/ffxi/Ruby_Ring)                |                         |
-|97         |[Koenig Shield](https://www.bg-wiki.com/ffxi/Koenig_Shield)|Buy General's shield from sparks shop. This has a lvl 58 smithing subcraft.|
-|104        |[Silver Cassandra](https://www.bg-wiki.com/ffxi/Silver_Cassandra)|Buy darksteel hexagun from sparks shop. This has a lvl 39 leather subcraft.|
+|97         |[Koenig Shield](https://www.bg-wiki.com/ffxi/Koenig_Shield)|<ul><li>Buy General's shield from sparks shop. This has a lvl 58 smithing subcraft</li></ul>|
+|104        |[Silver Cassandra](https://www.bg-wiki.com/ffxi/Silver_Cassandra)|<ul><li>Buy darksteel hexagun from sparks shop. This has a lvl 39 leather subcraft</li></ul>|
 </details>
 <details><summary>Leathercraft</summary>
 
@@ -276,8 +281,9 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 </details>
 <details><summary>Smithing</summary>
 
-| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
-| ------------- |:-------------:|    :-------------:|	
+| **NATURAL SKILL CAP**	|      **RECIPE**        | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTES** |
+| ------------- |:-------------:|    :-------------|
+| | | |	
 |0-50	|Smithing Kits           |                   |
 |4	    |[Bronze Sheet](https://www.bg-wiki.com/ffxi/Bronze_Sheet)|                   |
 |10	    |[Bronze Scales](https://www.bg-wiki.com/ffxi/Bronze_Scales)|                   |
@@ -293,24 +299,25 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 |55	    |[Darksteel Sheet         ](https://www.bg-wiki.com/ffxi/Darksteel_Sheet)|                   |
 |59	    |[Darksteel Scales](https://www.bg-wiki.com/ffxi/Darksteel_Scales)|                   |
 |62	    |[Darksteel Bolt Heads](https://www.bg-wiki.com/ffxi/Darksteel_Bolt_Heads)|                   |
-|64	    |[Darksteel Mufflers](https://www.bg-wiki.com/ffxi/Darksteel_Mufflers)|Buy chain mittens from the spark shop.|
+|64	    |[Darksteel Mufflers](https://www.bg-wiki.com/ffxi/Darksteel_Mufflers)|<ul><li>Buy chain mittens from the spark shop</li></ul>|
 |66         |[Nodowa](https://www.bg-wiki.com/ffxi/Nodowa)| |
 |70         |[Hien](https://www.bg-wiki.com/ffxi/Hien)| |
 |73	    |[Darksteel Pick](https://www.bg-wiki.com/ffxi/Darksteel_Pick)|                   |
 |75	    |[Darksteel Leggings](https://www.bg-wiki.com/ffxi/Darksteel_Leggings)|                   |
-|80	    |[Katzbalger](https://www.bg-wiki.com/ffxi/Katzbalger)|Buy broadsword from the sparks shop.|
+|80	    |[Katzbalger](https://www.bg-wiki.com/ffxi/Katzbalger)|<ul><li>Buy broadsword from the sparks shop</li></ul>|
 |83         |[Darksteel Nodowa](https://www.bg-wiki.com/ffxi/Darksteel_Nodowa)| |
 |84         |[Thick Mufflers](https://www.bg-wiki.com/ffxi/Thick_Mufflers)| |
-|90	    |[Adaman Ingot](https://www.bg-wiki.com/ffxi/Adaman_Ingot)|Adaman ores can be farmed in Gustav Tunnel from Pygmtoise.|
+|90	    |[Adaman Ingot](https://www.bg-wiki.com/ffxi/Adaman_Ingot)|<ul><li>Adaman ores can be farmed in Gustav Tunnel from Pygmtoise</li></ul>|
 |94	    |[Adaman Chain](https://www.bg-wiki.com/ffxi/Adaman_Chain)|                   |
-|98         |[Thokcha Ingot](https://www.bg-wiki.com/ffxi/Thokcha_Ingot)|Thokcha ore is a custom drop from sky nms.|
+|98         |[Thokcha Ingot](https://www.bg-wiki.com/ffxi/Thokcha_Ingot)|<ul><li>Thokcha ore is a custom drop from sky nms</li></ul>|
 |99	    |[Wootz Ingot](https://www.bg-wiki.com/ffxi/Wootz_Ingot)|                   |
-|104        |[Bahadur](https://www.bg-wiki.com/ffxi/Bahadur)|Check the auction house for jacaranda lumber or logs.<br/> Jacaranda logs come from [logging](https://www.bg-wiki.com/ffxi/Logging) in:<br/>[East Ronfaure (S)](https://www.bg-wiki.com/ffxi/East_Ronfaure_(S))<br/>[Jugner Forest (S)](https://www.bg-wiki.com/ffxi/Jugner_Forest_(S))|
+|104        |[Bahadur](https://www.bg-wiki.com/ffxi/Bahadur)|<ul><li>Jacaranda logs come from [logging](https://www.bg-wiki.com/ffxi/Logging) in:</li></br><li>[East Ronfaure (S)](https://www.bg-wiki.com/ffxi/East_Ronfaure_(S))</li></br><li> [Jugner Forest (S)](https://www.bg-wiki.com/ffxi/Jugner_Forest_(S)) </li></ul>|
 </details>
 <details><summary>Woodworking</summary>
 
-| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
-| ------------- |:-------------:|    :-------------:|
+| **NATURAL SKILL CAP**	|      **RECIPE**        | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTES** |
+| ------------- |:-------------:|    :-------------|
+| | | |
 |0-50	|    Woodworking Kits      |                       | 
 |5	    |[Maple Lumber](https://www.bg-wiki.com/ffxi/Maple_Lumber)|                       |
 |8	    |[Ash Lumber](https://www.bg-wiki.com/ffxi/Ash_Lumber)            |                       |
@@ -333,7 +340,7 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 |94     |[Eight-Sided Pole](https://www.bg-wiki.com/ffxi/Eight-Sided_Pole)| |
 |97     |    [Kapor Lumber](https://www.bg-wiki.com/ffxi/Kapor_Lumber)          |                       |
 |100	|    [Vejovis Wand](https://www.bg-wiki.com/ffxi/Vejovis_Wand)          |                       |
-|103    |[Jacaranda Lumber](https://www.bg-wiki.com/ffxi/Jacaranda_Lumber)|Check the auction house for jacaranda logs.<br/> Jacaranda logs come from [logging](https://www.bg-wiki.com/ffxi/Logging) in:<br/>[East Ronfaure (S)](https://www.bg-wiki.com/ffxi/East_Ronfaure_(S))<br/>[Jugner Forest (S)](https://www.bg-wiki.com/ffxi/Jugner_Forest_(S))|
+|103    |[Jacaranda Lumber](https://www.bg-wiki.com/ffxi/Jacaranda_Lumber)|<ul><li>Jacaranda logs come from [logging](https://www.bg-wiki.com/ffxi/Logging) in:</li></br><li>[East Ronfaure (S)](https://www.bg-wiki.com/ffxi/East_Ronfaure_(S))</li></br><li> [Jugner Forest (S)](https://www.bg-wiki.com/ffxi/Jugner_Forest_(S)) </li></ul>|
 
 </details>
 
