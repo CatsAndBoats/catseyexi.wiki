@@ -42,14 +42,16 @@ Notorious monsters spawn sequentially in the order below, with a cooldown of 3-5
 |3rd| [Battosai](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion#battosai) <br/>or<br/> [Bahamut](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion#bahamut)    | [Provenance](https://www.bg-wiki.com/ffxi/Provenance)      |  [Undulating Confluence](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion#undulating-confluence)       |  
 |4th| [Helga](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion#helga) | [Ra'Kaznar Turris](https://www.bg-wiki.com/ffxi/Ra%27Kaznar_Turris) | [Lower Jeuno Waypoint](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion#waypoint) |
 
-Upon admission to the battlefield, each player will receive the effect of Elvorseal. The player must keep this status effect on them through the end of the battle to receive credit. A death will result in loss of this status.   
+<!--Upon admission to the battlefield, each player will receive the effect of Elvorseal. The player must keep this status effect on them through the end of the battle to receive credit. A death will result in loss of this status.-->  
+Upon admission to the battlefield, each player will receive the effect of Elvorseal. The player must keep this status effect on them to receive credit during the fight. A death will result in loss of this status, but not remove credit accumulated to that point.  
+   
 ## **Pearlscale**
 ![image](https://user-images.githubusercontent.com/108164867/229382940-bf496485-e1ff-413e-8b48-46fc78ce6835.png)
 
 Players can purchase a custom item called Pearlscale from Nolan in [Norg](https://www.bg-wiki.com/ffxi/Norg) (I-7). Using this item will replace your Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once the notorious monster is defeated all players in that zone will lose the effect of Elvorseal. Escha beads will be rewarded and treasure may drop. See [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops) for potential treasure.
 
-:warning:**WARNING**:warning:  
- Players that do not have the Elvorseal status when the notorious monster dies will be instantly warped from the battlefield to their homepoint. This is a counter measure to stop players from being away from keyboard in these battlefields.  
+<!--:warning:**WARNING**:warning:  
+ Players that do not have the Elvorseal status when the notorious monster dies will be instantly warped from the battlefield to their homepoint. This is a counter measure to stop players from being away from keyboard in these battlefields.-->  
 
 ## Battle Updates
 Players can use the `!whereisdi` [custom command](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands) to determine the current location of the active domain invasion battle.
