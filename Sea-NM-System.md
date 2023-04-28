@@ -80,8 +80,8 @@ The [Sea endgame area](https://www.bg-wiki.com/ffxi/Category:Sea_NM_System) has 
 * Pets are summoned 3 at a time every 2.5 minutes  
 * Every 2 minutes Jailer of Love will change its elemental phase  
     * This is visible by a special animation  
-    * It's spells available change  
-    * Casting the same element it's current on will **CURE** Jailer of Love
+    * Its spells available change  
+    * Casting the same element its currently on will **CURE** Jailer of Love
 * Has customized drops, see [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops)
 * Jailer of Love is level 95
 * Qn'xzomit, Qn'hpemde, and Ruphuabo are level 82
