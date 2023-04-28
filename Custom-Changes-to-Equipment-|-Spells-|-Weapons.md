@@ -112,10 +112,30 @@ The spell is usable at level 74.
 
 ### Weapons 
 ---  
+<details><summary><b>Kraken Club<b/></summary>
+Kraken club can not be equipped while octave club is also equipped.  
+
+![image](https://user-images.githubusercontent.com/108164867/235044313-9dcb9b40-a5c0-426f-94c3-7778de2aacbb.png)
+
+
+
+</details>
 <details><summary><b>Mercurial Kris<b/></summary>
 Dancer has been added to the Mercurial Kris.  
 
 ![image](https://user-images.githubusercontent.com/108164867/224451465-5f1debae-a80c-4ba8-8370-93151719df6e.png)
+
+
+</details>
+<details><summary><b>Octave Club<b/></summary>
+Octave club can not be equipped while kraken club is also equipped.    
+
+No longer has a hidden job divisor.    
+Has the same stats and bonuses as kraken club.  
+ 
+![image](https://user-images.githubusercontent.com/108164867/235044723-ceac6aea-a8ee-4dc0-9246-6948b9562581.png)
+
+
 
 
 </details>
