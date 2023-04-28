@@ -54,6 +54,7 @@
 * [Exchanging Relic Weapons](https://github.com/CatsEyeXI/catseyexi/wiki/Exchanging-Relic-Weapons)
 * [Moblin Maze Mongers](https://github.com/CatsEyeXI/catseyexi/wiki/Moblin-Maze-Mongers-Custom-Drops)
 * [Salvage Gear](https://github.com/CatsEyeXI/catseyexi/wiki/Salvage-Gear)
+* [Sea NM System](https://github.com/CatsAndBoats/catseyexi/wiki/Sea-NM-System)
 * [Sky 2.0](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun))
 * [Synergy Items](https://github.com/CatsEyeXI/catseyexi/wiki/Synergy-Items)
 * [Working Battlefields](https://github.com/CatsAndBoats/catseyexi/wiki/Working-Battlefields)
