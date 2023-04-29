@@ -60,6 +60,8 @@
 * [Working Battlefields](https://github.com/CatsAndBoats/catseyexi/wiki/Working-Battlefields)
 * [ZNM](https://github.com/CatsEyeXI/catseyexi/wiki/Zeni-Notorious-Monsters)
 
+#### Events  
+* [Adventurer Milestone Rewards](https://github.com/CatsAndBoats/catseyexi/wiki/Adventurer-Milestone-Rewards)
 #### Jobs
 * [Bagua Attire Set](https://github.com/CatsAndBoats/catseyexi/wiki/Bagua-Attire-Set)
 * [Beastmaster Jug Pets](https://github.com/CatsAndBoats/catseyexi/wiki/Beastmaster-Jug-Pets)
