@@ -48,7 +48,9 @@ Click below to view the rewards available for new players.
 </details>
 <details><summary><b>Adventurer Milestone Rewards for new players.<b/></summary>  
 
-
+|<b>New Player Rewards<b/>|
+|:---:|
+|<!--blank-->|
 Conqueror  
 Glanzfaust  
 Yagrush  
@@ -137,7 +139,6 @@ Majestas
 Galatyn  
 Concordia  
 Machismo  
-
 Genbu's Kabuto  
 Genbu's Shield  
 Suzaku's Sune-Ate  
@@ -181,6 +182,9 @@ Click below to view the rewards available for existing players.
 </details>
 <details><summary><b>Adventurer Milestone Rewards for existing players.<b/></summary>
 
+|<b>Existing Player Rewards<b/>|
+|:---:|
+|<!--blank-->|
 Conqueror  
 Glanzfaust  
 Yagrush  
@@ -269,7 +273,6 @@ Majestas
 Galatyn  
 Concordia  
 Machismo  
-  
 Genbu's Kabuto  
 Genbu's Shield  
 Suzaku's Sune-Ate  
