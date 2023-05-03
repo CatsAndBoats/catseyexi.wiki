@@ -49,17 +49,18 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 | xipivot       |         
  
 ### <ins>Windower</ins>  
- |  **Addons**  |          | **Plugins**|
+|  **Addons**   |          | **Plugins**|
 | ------------- |----------|------------| 
-|autjoin        |          |autoexec    |
-|azuresets      |          |binder      |
-|barfiller      |          |config      |
-|battlemod      |          |delaymenot  |
-|blualert       |          |infobar     |
-|cancel         |          |sandbox     |
-|clock          |          |ssorganizer |
-|consolebg      |          |timers      |
-|distance       |          |weathermon  |
+| assist        |          |autoexec    |
+|autjoin        |          |binder      |
+|azuresets      |          |config      |
+|barfiller      |          |delaymenot  |
+|battlemod      |          |infobar     |
+|blualert       |          |sandbox     |
+|cancel         |          |ssorganizer |
+|clock          |          |timers      |
+|consolebg      |          |weathermon  |
+|distance       |          |
 |enternity      |          |
 |equipviewer    |          |
 |fastcs         |          |
@@ -71,6 +72,7 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 |scoreboard     |          |
 |sellnpc        |          |
 |send           |          |
+|sendtarget     |          |
 |setbgm         |          |
 |shortcut       |          |
 |skillchains    |          |
