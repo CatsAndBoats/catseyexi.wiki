@@ -39,6 +39,8 @@ The [Sea endgame area](https://www.bg-wiki.com/ffxi/Category:Sea_NM_System) has 
 ## Jailer of Prudence  
 <img src="https://user-images.githubusercontent.com/108164867/235056251-0465ad35-8521-421b-a6fc-1e8c65cf386f.png" width="600" height="300">  
 
+:warning:**WARNING**:warning:  One Jailer of Prudence must die and fully despawn before killing the second. If both die together no loot pool will load.  
+
 * Heavily resistant to bind, gravity, lullaby, paralyze, poison, silence, sleep, and stun  
 * Thief job  
 * Has a 30 minute rage timer  
