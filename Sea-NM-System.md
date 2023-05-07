@@ -69,7 +69,7 @@ The [Sea endgame area](https://www.bg-wiki.com/ffxi/Category:Sea_NM_System) has 
 
 * Heavily resistant to bind, gravity, lullaby, paralyze, poison, silence, sleep, and stun  
 * Black mage and summoner job  
-* Has a 1 hour rage timer   
+* Has an 80 minute rage timer   
 * Has high evasion    
 * Has additional melee effect of en-paralyze  
 * All enfeeble spells are area of effect  
