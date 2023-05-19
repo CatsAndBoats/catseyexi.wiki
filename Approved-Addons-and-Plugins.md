@@ -43,6 +43,7 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 | skillchains   |
 | sparks        |
 | status        |
+| targetlines   |
 | timers        |
 | timestamp     |
 | tparty        |
