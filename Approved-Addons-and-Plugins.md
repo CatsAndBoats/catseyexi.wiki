@@ -25,6 +25,7 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 | find          |          |shorthand      |
 | findall       |          |statustimers   |
 | fps           |          |watchexp       |      
+| GlamourUI     |
 | hxui          |
 | ibar          |
 | macrofix      |
