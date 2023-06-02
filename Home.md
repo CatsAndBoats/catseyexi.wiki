@@ -1,5 +1,5 @@
 ---
-![Logo_1](https://user-images.githubusercontent.com/108164867/224463103-f54a82a1-b1b7-4082-84ed-4c4e7f1f297d.png)
+![Catseye-Logo 2](https://github.com/CatsAndBoats/catseyexi/assets/65316697/ba989275-1dd6-487e-a580-57cdcbff6c23)
 
 ### Welcome Center
 * [Approved Addons and Plugins](https://github.com/CatsAndBoats/catseyexi/wiki/Approved-Addons-and-Plugins)
