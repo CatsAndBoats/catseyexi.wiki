@@ -23,6 +23,8 @@
 * [Custom Changes to HELM](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Changes-to-HELM)
 * [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
 
+#### Crystal Warrior  
+
 #### Custom NPC's
 * [Crystal Crunch (Crystal Exchanger)](https://github.com/CatsEyeXI/catseyexi/wiki/Crystal-Crunch-(Crystal-Exchanger))
 * [Cumetouflaix's ABC Item Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Cumetouflaix's-ABC-Item-Exchange)
