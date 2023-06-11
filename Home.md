@@ -24,6 +24,7 @@
 * [Kupo Shield](https://github.com/CatsEyeXI/catseyexi/wiki/Kupo-Shield)
 
 #### Crystal Warrior  
+* [Crystal Warrior FAQ](https://github.com/CatsAndBoats/catseyexi/wiki/Crystal-Warrior-FAQ)  
 
 #### Custom NPC's
 * [Crystal Crunch (Crystal Exchanger)](https://github.com/CatsEyeXI/catseyexi/wiki/Crystal-Crunch-(Crystal-Exchanger))
