@@ -3,7 +3,7 @@
 
 # <b><u>ADVENTURER MILESTONE REWARDS CAMPAIGN IS ACTIVE!</b></u>  
 The existing player limited time Adventurer Milestone campaign is active from  
-May 1st, 2023  to June 30th, 2023   
+July 17th, 2023  to TBA   
 <!-- comment the above out when it's over-->
 # About  
 To participate in the Adventurer Milestone Rewards players must complete objectives.  These objectives vary for new or existing players.  Rewards for new players are always active. Rewards for existing players are active four times a year for a limited time.   
@@ -26,7 +26,8 @@ New players must obtain rank 10 in any nation and at least one job leveled to 75
 Existing Player milestones are limited time events and the objectives change.  
 
 The existing player milestone for the current campaign is to defeat:  
-[Jailer of Love](https://github.com/CatsAndBoats/catseyexi/wiki/Sea-NM-System#jailer-of-love)    
+<!--[Jailer of Love](https://github.com/CatsAndBoats/catseyexi/wiki/Sea-NM-System#jailer-of-love)-->    
+[The Wyrmking Descends BCNM](https://www.bg-wiki.com/ffxi/The_Wyrmking_Descends)  
 <b>NOTE:</b> You must be in the alliance that has claim when it dies to receive credit.  
 
 ## Rewards  
