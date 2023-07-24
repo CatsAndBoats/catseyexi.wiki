@@ -45,6 +45,7 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 | sparks        |
 | status        |
 | targetlines   |
+| ticker        |
 | timers        |
 | timestamp     |
 | tparty        |
