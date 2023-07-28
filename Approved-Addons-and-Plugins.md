@@ -14,17 +14,18 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 | autojoin      |          |ashitacast     |
 | blumon        |          |dashcam        |
 | blusets       |          |dats           |
-| checker       |          |deeps          |
-| clock         |          |duration       |
-| debuff        |          |hardwaremouse  |
-| distance      |          |legacyac       |
-| drawdistance  |          |lootwhore      |  
-| enternity     |          |minimap        |
-| fastcs        |          |multisend      |
-| filters       |          |screenshot     |
-| find          |          |shorthand      |
-| findall       |          |statustimers   |
-| fps           |          |watchexp       |      
+| chains        |          |deeps          |
+| checker       |          |duration       |
+| clock         |          |hardwaremouse  |
+| debuff        |          |legacyac       |
+| distance      |          |lootwhore      |
+| drawdistance  |          |minimap        |  
+| enternity     |          |multisend      |
+| fastcs        |          |screenshot     |
+| filters       |          |shorthand      |
+| find          |          |statustimers   |
+| findall       |          |watchexp       |
+| fps           |                
 | GlamourUI     |
 | hxui          |
 | ibar          |
