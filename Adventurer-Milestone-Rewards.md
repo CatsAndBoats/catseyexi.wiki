@@ -21,6 +21,7 @@ To participate in the Adventurer Milestone Rewards players must complete objecti
 ## New Player Milestone  
 The New Player milestone is a static objective and is always active.  
 New players must obtain rank 10 in any nation and at least one job leveled to 75. 
+
 **Note**: Players have 90 days from character creation to achieve and claim this reward or it is forfeit
 
 ## Existing Player Milestone  
